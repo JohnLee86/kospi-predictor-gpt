@@ -3,3 +3,6 @@ __pycache__/
 *.errors.json
 output/
 .venv/
+research_data/
+research_results/*.parquet
+*.log

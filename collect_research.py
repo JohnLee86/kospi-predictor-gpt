@@ -36,6 +36,9 @@ def fetch(row):
     return code,error
 
 def main():
+    if not Path('listing.csv').exists():
+        import FinanceDataReader as fdr
+        fdr.StockListing('KOSPI').to_csv('listing.csv',index=False)
     listing=pd.read_csv('listing.csv',dtype={'Code':str})
     listing.to_csv(ROOT/'universe.csv',index=False)
     failures=[]

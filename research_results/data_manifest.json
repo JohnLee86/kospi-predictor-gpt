@@ -1,0 +1,14 @@
+{
+  "source": "NAVER fchart daily XML",
+  "start": "2016-10-01",
+  "end": "2026-12-09",
+  "universe": "KOSPI current listing 2026-12-09, including preferred shares",
+  "requested_stocks": 935,
+  "downloaded_stocks": 935,
+  "rows": 2172372,
+  "min_date": "2016-10-04 00:00:00",
+  "max_date": "2026-12-09 00:00:00",
+  "failures": [],
+  "sha256": "9b7d12b275026b4fe921641fb31de28e74d94938120cc591f21c7a7acc2751f4",
+  "survivorship_bias": true
+}

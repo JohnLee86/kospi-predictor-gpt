@@ -1,0 +1,12 @@
+{
+  "input_rows": 2172372,
+  "invalid_rows": 0,
+  "stocks": 935,
+  "nonconsecutive_or_unknown_labels": 912,
+  "usable_rows": 2099844,
+  "usable_start": "2016-12-27 00:00:00",
+  "usable_end": "2026-12-09 00:00:00",
+  "sessions": 2439,
+  "candidate_rows": 1062217,
+  "large_forward_moves_abs_gt_35pct": 12
+}

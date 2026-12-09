@@ -28,3 +28,28 @@ python -m unittest -v
 데모는 무작위 합성 데이터이며 시장 성과 근거가 아닙니다.
 
 데이터 API: https://github.com/FinanceData/FinanceDataReader
+
+## 10년 데이터 개선 실험 (2026-12-09)
+
+[상세 결과 보고서](BACKTEST_REPORT_20261209.md)와 [사전 평가 설계](RESEARCH_PLAN.md)를 참고하세요. 현재 코스피 935개 종목의 약 10년 시세를 수집해, 2019~2023년에 모델을 비교하고 선택을 고정한 뒤 2024년 이후를 별도로 평가했습니다. 기존 `predictor.py`는 비교용 원형으로 유지하며, 검증에서 선택한 모델은 `predict_improved.py`에서 사용할 수 있습니다. 모델 이름의 improved는 개발 버전을 구분하는 이름이며 수익 개선을 보장하지 않습니다.
+
+데이터를 새로 받을 때는 `python collect_research.py`를 실행하세요. 원본 입력 스냅샷을 사용하는 경우 압축파일의 가격 Parquet와 메타데이터를 `research_data/` 아래에 놓습니다. 공개 저장소에는 원본 가격 전체를 포함하지 않습니다. 재수집 시 현재 종목 목록과 공급자 수정 때문에 이번 결과와 입력이 달라질 수 있습니다.
+
+기존 결과 파일을 유지하면서 재현하려면 별도 출력 폴더를 사용합니다.
+
+```bash
+export KOSPI_RESEARCH_OUT=research_reproduction
+python research.py prepare
+python research.py validation
+python research.py holdout
+python research.py report
+python make_research_report.py
+```
+
+검증에서 선택한 모델로 새 기준일의 후보를 계산하려면, 수집 데이터와 지표를 갱신한 뒤 실행합니다. 확정된 일봉이 있는 기준일만 사용하세요.
+
+```bash
+python predict_improved.py --asof 2026-12-09
+```
+
+`research_results/selection.json`은 최종 평가 전에 고정한 후보와 설정입니다. 모델 개선 여부는 최종 평가와 비용 가정을 함께 보고 판단해야 합니다. 일별 적중률의 블록 부트스트랩은 같은 날 종목 간 상관과 날짜별 의존성을 일부 고려하지만, 현재 상장종목 기반 생존편향을 없애지는 못합니다.

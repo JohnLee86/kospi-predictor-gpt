@@ -18,7 +18,7 @@ from sklearn.metrics import brier_score_loss, roc_auc_score
 from threadpoolctl import threadpool_limits
 from predictor import features, FEATURES
 
-ROOT=Path('research_results'); ROOT.mkdir(exist_ok=True)
+ROOT=Path(os.environ.get('KOSPI_RESEARCH_OUT','research_results')); ROOT.mkdir(parents=True,exist_ok=True)
 CLOSE_FEATURES=['r1','r2','r3','r5','r10','r20','r60','volatility','vol5','ma20','ma60','rsi14','drawdown60','lag1','lag2','rank1','rank5','rank20','market1','market5','breadth','relative1','relative5']
 V1_FEATURES=['v1_'+col for col in FEATURES]
 MODELS=['v1_logit','close_logit','close_boost','reversal']
