@@ -1,0 +1,50 @@
+{
+  "config": {
+    "train_sessions": 504,
+    "half_life_sessions": 126,
+    "stock_iterations": 100,
+    "stock_leaves": 15,
+    "stock_min_leaf": 200,
+    "stock_l2": 20,
+    "calibration_months": 6,
+    "calibration_min_samples": 5000,
+    "calibration_min_days": 40,
+    "seed": 42,
+    "minimum_picks": 200,
+    "minimum_active_days": 60,
+    "target": 0.7,
+    "data_end": "2026-12-09",
+    "evaluation_status": "reused retrospective evaluation, NOT untouched or prospective",
+    "cost_assumption": 0.003
+  },
+  "policy": {
+    "score": "calibrated",
+    "top": 10,
+    "minimum_probability": 0,
+    "market_minimum": 0
+  },
+  "validation": {
+    "policy": {
+      "score": "calibrated",
+      "top": 10,
+      "minimum_probability": 0,
+      "market_minimum": 0
+    },
+    "picks": 4910,
+    "correct": 2352,
+    "active_days": 491,
+    "total_days": 491,
+    "coverage": 1.0,
+    "precision": 0.4790224032586558,
+    "wilson_low": 0.46507083537993626,
+    "wilson_high": 0.49300677135447685,
+    "mean_daily_net_active": -0.002745677748430049,
+    "mean_daily_net_all": -0.002745677748430049,
+    "mean_daily_gross_active": 0.0002531002556432713
+  },
+  "development_candidates": 72,
+  "finalists": 5,
+  "source_sha256": "820dabe2751c2fb49c428482546644577659b1970e099e68c9d8d7b917e99108",
+  "feature_sha256": "b5ce47f6817fea3f12b89adb404816ad91916c5df3ad98a92c09b517e8fa8b8e",
+  "status": "policy chosen using 2019-2023 only; next stage reuses previously examined 2024-2026"
+}
