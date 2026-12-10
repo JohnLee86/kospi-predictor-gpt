@@ -6,3 +6,4 @@ output/
 research_data/
 research_results/*.parquet
 *.log
+target70_results/*.parquet

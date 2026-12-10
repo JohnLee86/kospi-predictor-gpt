@@ -1,0 +1,97 @@
+[
+  {
+    "policy": {
+      "score": "calibrated",
+      "top": 10,
+      "minimum_probability": 0.5,
+      "market_minimum": 0
+    },
+    "picks": 391,
+    "correct": 192,
+    "active_days": 42,
+    "total_days": 491,
+    "coverage": 0.0855397148676171,
+    "precision": 0.49104859335038364,
+    "wilson_low": 0.44182447206452913,
+    "wilson_high": 0.5404468995437312,
+    "mean_daily_net_active": -0.0022599029749629075,
+    "mean_daily_net_all": -0.00019331145610680678,
+    "mean_daily_gross_active": 0.0007329541678942352
+  },
+  {
+    "policy": {
+      "score": "blend",
+      "top": 10,
+      "minimum_probability": 0.5,
+      "market_minimum": 0
+    },
+    "picks": 548,
+    "correct": 289,
+    "active_days": 57,
+    "total_days": 491,
+    "coverage": 0.11608961303462322,
+    "precision": 0.5273722627737226,
+    "wilson_low": 0.48552628107904927,
+    "wilson_high": 0.5688371449475496,
+    "mean_daily_net_active": 0.0013068842206473074,
+    "mean_daily_net_all": 0.00015171568345600118,
+    "mean_daily_gross_active": 0.004306884220647309
+  },
+  {
+    "policy": {
+      "score": "blend",
+      "top": 3,
+      "minimum_probability": 0.5,
+      "market_minimum": 0
+    },
+    "picks": 169,
+    "correct": 91,
+    "active_days": 57,
+    "total_days": 491,
+    "coverage": 0.11608961303462322,
+    "precision": 0.5384615384615384,
+    "wilson_low": 0.46328048351824724,
+    "wilson_high": 0.6119328910397296,
+    "mean_daily_net_active": 0.0012447625842529563,
+    "mean_daily_net_all": 0.00014450400672590322,
+    "mean_daily_gross_active": 0.004244762584252958
+  },
+  {
+    "policy": {
+      "score": "blend",
+      "top": 10,
+      "minimum_probability": 0,
+      "market_minimum": 0
+    },
+    "picks": 4910,
+    "correct": 2327,
+    "active_days": 491,
+    "total_days": 491,
+    "coverage": 1.0,
+    "precision": 0.47393075356415476,
+    "wilson_low": 0.4599898663942339,
+    "wilson_high": 0.4879124021689203,
+    "mean_daily_net_active": -0.002428541147518535,
+    "mean_daily_net_all": -0.002428541147518535,
+    "mean_daily_gross_active": 0.0005677928647014241
+  },
+  {
+    "policy": {
+      "score": "calibrated",
+      "top": 10,
+      "minimum_probability": 0,
+      "market_minimum": 0
+    },
+    "picks": 4910,
+    "correct": 2352,
+    "active_days": 491,
+    "total_days": 491,
+    "coverage": 1.0,
+    "precision": 0.4790224032586558,
+    "wilson_low": 0.46507083537993626,
+    "wilson_high": 0.49300677135447685,
+    "mean_daily_net_active": -0.002745677748430049,
+    "mean_daily_net_all": -0.002745677748430049,
+    "mean_daily_gross_active": 0.0002531002556432713
+  }
+]
