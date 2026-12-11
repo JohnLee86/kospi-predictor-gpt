@@ -35,7 +35,7 @@ def main():
     digest=hashlib.sha256(source.read_bytes()).hexdigest()
     if digest!=meta['forecast_sha256']:raise ValueError('Published forecast was altered')
     with source.open() as handle:forecast=list(csv.DictReader(handle))
-    if len(forecast)!=20 or len({r['code'] for r in forecast})!=20:raise ValueError('Expected 20 distinct recorded forecasts')
+    if not forecast or len({r['code'] for r in forecast})!=len(forecast):raise ValueError('Expected distinct recorded forecasts')
     out=root/'evaluation';out.mkdir(exist_ok=True)
     if (out/'summary.json').exists():raise FileExistsError('Existing evaluation is frozen; preserve it before making a revised version')
     rawdir=out/'raw';rawdir.mkdir(exist_ok=True)

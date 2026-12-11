@@ -1,0 +1,18 @@
+{
+  "observed_close_up_rate": 0.1,
+  "mean_forecast_probability_pct": 45.218957317,
+  "one_day_calibration_gap_pp": 35.218957317,
+  "top20_probability_range_pp": 0.059575810000001006,
+  "max_probability_pct": 45.25664827,
+  "recommendable_at_60pct": 0,
+  "market_reference": {
+    "up": 91,
+    "down": 789,
+    "flat": 28,
+    "up_fraction": 0.10022026431718062,
+    "index_change_pct": -5.36,
+    "source": "https://www.yna.co.kr/view/AKR20261211125051008?section=economy%2Fall",
+    "warning": "Different universe/session aggregation; this is context, not a matched-universe benchmark"
+  },
+  "interpretation": "One correlated trading day does not establish long-run accuracy. Threshold/ranking/information/session checks need improvement."
+}

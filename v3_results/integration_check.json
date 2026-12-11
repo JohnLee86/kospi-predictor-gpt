@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-12-11T09:42:00.393696+00:00",
+  "collected_unique_events": 917,
+  "english_events_collected": 124,
+  "issuer_events_collected": 21,
+  "financial_companies": 20,
+  "companies_with_context": 20,
+  "companies_with_recent_text": 20,
+  "recent_official_event_incidences": 1,
+  "financial_available_companies": 20,
+  "qualified_recommendations": 0,
+  "hybrid_model_trained": false,
+  "reason": "No historical first-observed news+outcome dataset exists. Pipeline and actual inputs are connected; predictive gain is not established.",
+  "errors": [],
+  "purpose": "after-outcome integration audit only; predictive gains not tested",
+  "issuer_company_rss_registry_coverage": "1/20 verified; other issuers use recent-50 disclosure feed and press search"
+}

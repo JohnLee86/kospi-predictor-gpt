@@ -85,7 +85,7 @@ def main():
     # Default research study cutoff remains unchanged; live prediction supplies its own.
     f=research.prepare(full,save=False,end=a.asof)
     candidates=f[(f.date==asof)&f.eligible].copy()
-    if len(candidates)<a.top:raise ValueError('Not enough current candidates')
+    if len(candidates)<min(a.top,100):raise ValueError('Not enough current candidates')
     sessions=sorted(f.loc[f.date<asof,'date'].unique())[-756:]
     train=f[(f.date>=sessions[0])&(f.date<asof)&(f.target_date<=asof)&f.target.notna()]
     assert train.target_date.max()<=asof
@@ -100,7 +100,7 @@ def main():
     result['rank']=np.arange(1,len(result)+1)
     result=result[['rank','code','name','data_asof','close','forecast_date','model_probability','r1','r5','r20','liquidity']]
     result.to_csv(root/'forecast.csv',index=False,float_format='%.10f')
-    metadata={'target_date':a.target,'data_asof':a.asof,'universe_snapshot':'KOSPI 935 stocks as of 2026-12-09; new listings lack sufficient history','requested_codes':len(codes),'quotes_on_asof':len(latest),'download_errors':errors,'overlap_price_mismatch_excluded':mismatched,'eligible_candidates':len(candidates),'train_rows':len(train),'train_last_feature':str(train.date.max()),'train_last_label':str(train.target_date.max()),'model':selected,'prior_top10_hit_rate':.4690909090909091,'top20_accuracy_not_validated':True,'inputs':'NAVER daily OHLCV through asof; news and overnight overseas markets are not model inputs','frozen_at_utc':datetime.now(timezone.utc).isoformat(),'refreshed_overlap':'latest five available bars replace original overlap through asof; >1% overlap close changes excluded','recent_input_hashes':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(recent.glob('*.csv'))},'quote_sha256':hashlib.sha256((root/'input_quotes.csv').read_bytes()).hexdigest(),'forecast_sha256':hashlib.sha256((root/'forecast.csv').read_bytes()).hexdigest()}
+    metadata={'target_date':a.target,'data_asof':a.asof,'universe_snapshot':'KOSPI 935 stocks as of 2026-12-09; new listings lack sufficient history','requested_codes':len(codes),'quotes_on_asof':len(latest),'download_errors':errors,'overlap_price_mismatch_excluded':mismatched,'eligible_candidates':len(candidates),'train_rows':len(train),'train_last_feature':str(train.date.max()),'train_last_label':str(train.target_date.max()),'model':selected,'prior_top10_hit_rate':.4690909090909091,'number_selected':len(result),'ranking_size_accuracy_not_validated':True,'inputs':'NAVER daily OHLCV through asof; news and overnight overseas markets are not model inputs','frozen_at_utc':datetime.now(timezone.utc).isoformat(),'refreshed_overlap':'latest five available bars replace original overlap through asof; >1% overlap close changes excluded','recent_input_hashes':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(recent.glob('*.csv'))},'quote_sha256':hashlib.sha256((root/'input_quotes.csv').read_bytes()).hexdigest(),'forecast_sha256':hashlib.sha256((root/'forecast.csv').read_bytes()).hexdigest()}
     (root/'metadata.json').write_text(json.dumps(metadata,ensure_ascii=False,indent=2))
     print(json.dumps(metadata,ensure_ascii=False,indent=2),flush=True)
     print(result.to_string(index=False),flush=True)

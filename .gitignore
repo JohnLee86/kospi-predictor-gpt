@@ -7,3 +7,6 @@ research_data/
 research_results/*.parquet
 *.log
 target70_results/*.parquet
+context_data/
+ops_history/
+nightly_experiments/
