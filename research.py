@@ -25,10 +25,10 @@ MODELS=['v1_logit','close_logit','close_boost','reversal']
 CONFIG={'validation_start':'2019-01-01','validation_end':'2023-12-31','holdout_start':'2024-01-01','end':'2026-12-09','train_sessions':756,'refit':'monthly','top':10,'min_trailing_value':1e9,'cost_assumption':0.003,'bootstrap_block_sessions':20,'bootstrap_repetitions':3000,'seed':42,'selection_rule':'maximum mean daily top10 hit rate on 2019-2023; no holdout selection'}
 
 
-def prepare(prices=None, save=True):
+def prepare(prices=None, save=True, end="2026-12-09"):
     p=pd.read_parquet('research_data/prices.parquet') if prices is None else prices.copy()
     p['date']=pd.to_datetime(p.date)
-    p=p[(p.date>='2016-10-01')&(p.date<='2026-12-09')].sort_values(['code','date'])
+    p=p[(p.date>='2016-10-01')&(p.date<=end)].sort_values(['code','date'])
     if p.duplicated(['code','date']).any(): raise ValueError('duplicate code/date')
     invalid=(p.close<=0)|p[['close','volume','open','high','low']].isna().any(axis=1)|(p.volume<0)
     audit={'input_rows':len(p),'invalid_rows':int(invalid.sum()),'stocks':p.code.nunique()}
