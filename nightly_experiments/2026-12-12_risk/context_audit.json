@@ -1,0 +1,35 @@
+{
+  "manifest": {
+    "observed_at": "2026-12-11T16:56:12.620191+00:00",
+    "companies": 20,
+    "events_seen": 843,
+    "unique_events_total": 1131,
+    "english_events": 223,
+    "issuer_events": 21,
+    "issuer_registry_coverage": 1,
+    "financial_snapshots": 20,
+    "financial_with_values": 20,
+    "errors": [
+      {
+        "kind": "news",
+        "label": "002960",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "kind": "news",
+        "label": "294870",
+        "error": "HTTP Error 429: Too Many Requests"
+      }
+    ],
+    "historical_news_training_available": false,
+    "warning": "These events were first observed now. They cannot be used to replay an earlier prediction as if known then."
+  },
+  "unknown_publication": 0,
+  "correction_title_flags": 6,
+  "exact_title_duplicate_groups": 34,
+  "limitations": [
+    "Translation duplicates, spam and ambiguous company links require further review; flags are not verified clean data",
+    "Only 1/20 official issuer mappings; no historical licensed archive obtained"
+  ],
+  "can_promote": false
+}
