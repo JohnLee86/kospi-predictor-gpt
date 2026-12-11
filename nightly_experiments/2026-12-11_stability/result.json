@@ -1,0 +1,52 @@
+{
+  "experiment": "monthly_lower_decile_selection_v1",
+  "development": "2019-2023",
+  "final": "2024-2026 previously inspected; retrospective only",
+  "selection_scores": {
+    "close_boost": -0.007114546579497872,
+    "close_logit": -0.008789300411168368,
+    "reversal": -0.00993002017695192,
+    "v1_logit": -0.00923867722191645
+  },
+  "results": [
+    {
+      "split": "validation",
+      "model": "close_boost",
+      "days": 1233,
+      "net_mean": -0.0027493957191848926,
+      "net_ci95": [
+        -0.0037665895868485987,
+        -0.001696315438150361
+      ],
+      "hit": 0.4667477696674777,
+      "same_pool_hit": 0.45409039465125356,
+      "rank_auc": 0.5194951891412188,
+      "abstention_rate": 0,
+      "cost": 0.003
+    },
+    {
+      "split": "reused_final",
+      "model": "close_boost",
+      "days": 715,
+      "net_mean": -0.003180946450044051,
+      "net_ci95": [
+        -0.004359164847215181,
+        -0.0020399739095906468
+      ],
+      "hit": 0.4690909090909091,
+      "same_pool_hit": 0.45770815939588144,
+      "rank_auc": 0.5184462603160577,
+      "abstention_rate": 0,
+      "cost": 0.003
+    }
+  ],
+  "promoted": false,
+  "missing": [
+    "fresh untouched final",
+    "point-in-time news ablation",
+    "certified regular-session labels",
+    "paired incumbent excess-return interval",
+    "market risk conditional model"
+  ],
+  "interpretation": "Actual retrospective price-only robustness experiment; no hybrid improvement claim"
+}
