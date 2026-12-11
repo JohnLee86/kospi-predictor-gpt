@@ -1,0 +1,48 @@
+{
+  "experiment": "lagged_breadth_cash_gate_v1",
+  "threshold": 0.75,
+  "development_scores": {
+    "0": -0.0027411408377669747,
+    "0.35": -0.0019258672105495996,
+    "0.45": -0.001180981797102157,
+    "0.55": -0.000730663062547513,
+    "0.65": -0.00032711779172171735,
+    "0.75": 0.00017243571767544422,
+    "1.01": 0.0
+  },
+  "results": [
+    {
+      "split": "development",
+      "days": 1233,
+      "active_days": 97,
+      "abstention_rate": 0.921330089213301,
+      "net_per_calendar_session": 0.00017243571767544422,
+      "baseline_net": -0.0027493957191848926,
+      "paired_excess_ci95": [
+        0.0018718081304888833,
+        0.003940723213806912
+      ],
+      "active_hit": 0.5278350515463917,
+      "active_pool_hit": 0.5298114721525705,
+      "active_auc": 0.5279876674903661
+    },
+    {
+      "split": "reused_final",
+      "days": 715,
+      "active_days": 61,
+      "abstention_rate": 0.9146853146853147,
+      "net_per_calendar_session": -0.00014423710421061046,
+      "baseline_net": -0.003180946450044051,
+      "paired_excess_ci95": [
+        0.0019093570817475178,
+        0.004259331752268668
+      ],
+      "active_hit": 0.5065573770491804,
+      "active_pool_hit": 0.4814138482934225,
+      "active_auc": 0.5327799535863932
+    }
+  ],
+  "cost": 0.003,
+  "promoted": false,
+  "limitation": "Final reused; breadth proxy is same liquidity pool, not KOSPI index. Cash counts as zero return, not a successful prediction. No verified historical news/financial ablation. No positive-return promotion claim."
+}
