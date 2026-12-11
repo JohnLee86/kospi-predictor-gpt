@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-11",
+  "base_date": "2026-12-10",
+  "stocks": 20,
+  "close_up": 2,
+  "close_flat": 0,
+  "close_down": 18,
+  "high_above_base": 13,
+  "high_equal_base": 1,
+  "high_below_base": 6,
+  "mean_close_change_pct": -2.699406948018209,
+  "mean_high_change_pct": 0.6517426583287064,
+  "fetched_at_utc": "2026-12-11T09:18:32.197261+00:00",
+  "source": "NAVER daily chart OHLC, provider values at fetch time; not a certified exchange-only settlement",
+  "forecast_sha256": "1521f11079a3c9909ad9c40f36bae94eab6e10b6140ea476af432d6b9a870f0d",
+  "results_sha256": "b6833ae246c0a28eb9054b264ee6ebe3b2c2be5dc1a05bf74273a09a539205db",
+  "baseline_revisions": [],
+  "baseline_policy": "Always compare with price frozen at forecast time, never change baseline retroactively",
+  "high_note": "High above prior close is separate from original close-to-close target and is not an executable return",
+  "sources": [
+    {
+      "code": "137310",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=137310&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "da6b6139f898d42b19b147c013d26fdb166bf3840231011a5f7cfc4f018a7bc7"
+    },
+    {
+      "code": "178920",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=178920&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "3d7c44b0e63a35d39875150d8c5cfe0190ab82567079303905006e832b465165"
+    },
+    {
+      "code": "047050",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=047050&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "c33ab1847561743824aa59ae694f5e7203749039eac9068031fab258d4748f9b"
+    },
+    {
+      "code": "004170",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=004170&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "66ef17b51acafa1eeea34227d421fce7aa0406079fd26f4fac24d78cf2f1f7c2"
+    },
+    {
+      "code": "009540",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=009540&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "21c4a42a22a58bc98a8aa5f844760117a6fb0b19b687ecf7d8b03dcd84ad4614"
+    },
+    {
+      "code": "009420",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=009420&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "8772466fdf85ed74803b3444f0755667c035a223096335a05fb9ec44b0785959"
+    },
+    {
+      "code": "000490",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=000490&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "3f90608361bf9688f9e5992f5e1fad6f55bf088fee28de9e9910e23cf70862ef"
+    },
+    {
+      "code": "031210",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=031210&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "65aeed1eb5f46692fb961eb6085e09fe279fb7455785e80585800232669fcfa4"
+    },
+    {
+      "code": "439260",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=439260&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "4911594276f499b3259d1100389cfa70475e44dc402c39bbb018a5309e03b22f"
+    },
+    {
+      "code": "499790",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=499790&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "313d049fbd625606c83bb8019af4208d637c99351bf1e5a7c3842430698a1e6c"
+    },
+    {
+      "code": "009240",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=009240&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "0a277210d819a21ce34b1a02d0d9b245bb4bff93b68e9177a4ef1bab37e1a935"
+    },
+    {
+      "code": "161000",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=161000&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "9793b6d1cedb47393d39b2a666085ae42fc8db54e3495d98f67d0d4f93be731d"
+    },
+    {
+      "code": "005440",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=005440&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "1a37c630cdf1d5feb07a8f8c128b7e671aa5b4411fcaef651811b507469614d8"
+    },
+    {
+      "code": "002960",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=002960&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "a103947d0e15dff08f1e51f366ac2f9a1fa1d6d7349b32dac622a8150976e5bd"
+    },
+    {
+      "code": "004020",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=004020&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "29c8a7b611278a0c3f141b6ea71127a8f29c7fce793f9ee64874a3698b949a93"
+    },
+    {
+      "code": "006040",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=006040&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "2fc82394bb23994dd1a016a2e6420b6c97f3be6e7532068e3c8ece81a00c901c"
+    },
+    {
+      "code": "214420",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=214420&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "1462f4ffce87c8395e92ed702ac0d7f7471f21c2236dcb8e8ba3e7ecac3088cb"
+    },
+    {
+      "code": "175330",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=175330&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "0ef7678e2015bf74d7bab855b348753110ab0fd2c4695fb2970dcb3370bef6b7"
+    },
+    {
+      "code": "294870",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=294870&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "4c08b2b4118d6a63ad1c161146e653b4eeeb1746cb4a1ee5313509b7ca8bdd54"
+    },
+    {
+      "code": "018880",
+      "url": "https://fchart.stock.naver.com/sise.nhn?symbol=018880&timeframe=day&count=5&requestType=0",
+      "raw_sha256": "2021181105fc3de5de805d06a307349854c1ab1946bf1471467c56fa75fe04d7"
+    }
+  ]
+}
