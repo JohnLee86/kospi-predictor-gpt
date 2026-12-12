@@ -1,0 +1,61 @@
+{
+  "experiment": "lagged_daily_ridge_expected_return_gate_v1",
+  "train": "2019-2021",
+  "validation": "2022-2023",
+  "final": "2024+ already inspected; retrospective",
+  "alpha": 10000,
+  "selection_scores": {
+    "1": -0.0005787723557311861,
+    "100": -0.00026436693332544415,
+    "10000": 0.0
+  },
+  "features": [
+    "pool_hit_lag",
+    "pool_hit_mean20",
+    "open_close_net_lag",
+    "open_close_net_mean20",
+    "auc_all_lag",
+    "auc_all_mean20"
+  ],
+  "results": [
+    {
+      "split": "validation_2022_2023",
+      "days": 491,
+      "active_days": 0,
+      "abstention": 1.0,
+      "net": 0.0,
+      "baseline_net": -0.0035362310838341444,
+      "paired_excess_ci95": [
+        0.002209806607607872,
+        0.004883819793038302
+      ],
+      "active_hit": null,
+      "active_pool_hit": null,
+      "active_auc": null
+    },
+    {
+      "split": "reused_final_2024_plus",
+      "days": 715,
+      "active_days": 0,
+      "abstention": 1.0,
+      "net": 0.0,
+      "baseline_net": -0.003180946450044051,
+      "paired_excess_ci95": [
+        0.0021164848145253643,
+        0.0043835828029172305
+      ],
+      "active_hit": null,
+      "active_pool_hit": null,
+      "active_auc": null
+    }
+  ],
+  "cost": 0.003,
+  "promoted": false,
+  "limitations": [
+    "Daily meta-model rather than stock-level model",
+    "Historical news/financial ablation unavailable",
+    "Market proxy is same liquidity pool",
+    "Not independent untouched final",
+    "Missing verified label availability timestamps; no deployment"
+  ]
+}
