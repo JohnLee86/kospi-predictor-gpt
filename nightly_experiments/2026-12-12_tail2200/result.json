@@ -1,0 +1,48 @@
+{
+  "experiment": "development_daily_expected_shortfall_selection_v1",
+  "development_scores": {
+    "close_boost": -0.03746539861169042,
+    "close_logit": -0.04569913855352702,
+    "reversal": -0.04448239874505428,
+    "v1_logit": -0.045890395292107845
+  },
+  "results": [
+    {
+      "split": "development",
+      "model": "close_boost",
+      "days": 1233,
+      "net_mean": -0.0027493957191848926,
+      "net_ci95": [
+        -0.0038224059958460064,
+        -0.0017483140132874035
+      ],
+      "worst_decile_mean": -0.03746539861169042,
+      "hit": 0.4667477696674777,
+      "same_pool_hit": 0.45409039465125356,
+      "auc": 0.5194951891412188,
+      "abstention_rate": 0
+    },
+    {
+      "split": "reused_final",
+      "model": "close_boost",
+      "days": 715,
+      "net_mean": -0.003180946450044051,
+      "net_ci95": [
+        -0.004369220248684616,
+        -0.002021809581764203
+      ],
+      "worst_decile_mean": -0.03385094223174008,
+      "hit": 0.4690909090909091,
+      "same_pool_hit": 0.45770815939588144,
+      "auc": 0.5184462603160577,
+      "abstention_rate": 0
+    }
+  ],
+  "promoted": false,
+  "limitations": [
+    "Reused final, not untouched",
+    "No point-in-time historical news or financial ablation",
+    "Price replay without retraining",
+    "No certified market index comparison"
+  ]
+}
