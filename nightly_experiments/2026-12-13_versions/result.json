@@ -1,0 +1,54 @@
+{
+  "runs": [
+    {
+      "run": "20261211T093012Z",
+      "content_versions_added": 885,
+      "observed_at": "2026-12-11T09:30:12.921274+00:00"
+    },
+    {
+      "run": "20261211T093314Z",
+      "content_versions_added": 32,
+      "observed_at": "2026-12-11T09:33:14.851385+00:00"
+    },
+    {
+      "run": "20261211T094200Z",
+      "content_versions_added": 1,
+      "observed_at": "2026-12-11T09:42:00.393696+00:00"
+    },
+    {
+      "run": "20261211T130452Z",
+      "content_versions_added": 116,
+      "observed_at": "2026-12-11T13:04:52.356627+00:00"
+    },
+    {
+      "run": "20261211T165612Z",
+      "content_versions_added": 114,
+      "observed_at": "2026-12-11T16:56:12.620191+00:00"
+    },
+    {
+      "run": "20261211T195629Z",
+      "content_versions_added": 109,
+      "observed_at": "2026-12-11T19:56:29.219565+00:00"
+    },
+    {
+      "run": "20261212T125726Z",
+      "content_versions_added": 283,
+      "observed_at": "2026-12-12T12:57:26.600119+00:00"
+    },
+    {
+      "run": "20261212T165742Z",
+      "content_versions_added": 57,
+      "observed_at": "2026-12-12T16:57:42.889847+00:00"
+    },
+    {
+      "run": "20261212T200538Z",
+      "content_versions_added": 33,
+      "observed_at": "2026-12-12T20:05:38.536681+00:00"
+    }
+  ],
+  "stored_versions": 1630,
+  "events_with_changed_content": 31,
+  "mode": "shadow only; collector unchanged",
+  "promoted": false,
+  "limitation": "Reconstructed from saved snapshots; changes between snapshots cannot be recovered. No model accuracy claim."
+}
