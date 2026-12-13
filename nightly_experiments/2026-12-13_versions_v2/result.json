@@ -1,0 +1,91 @@
+{
+  "experiment": "reverse_order_snapshot_replay_v2",
+  "runs": [
+    {
+      "run": "20261213T130231Z",
+      "observed_at": "2026-12-13T13:02:31.094238+00:00"
+    },
+    {
+      "run": "20261212T200538Z",
+      "observed_at": "2026-12-12T20:05:38.536681+00:00"
+    },
+    {
+      "run": "20261212T165742Z",
+      "observed_at": "2026-12-12T16:57:42.889847+00:00"
+    },
+    {
+      "run": "20261212T125726Z",
+      "observed_at": "2026-12-12T12:57:26.600119+00:00"
+    },
+    {
+      "run": "20261211T195629Z",
+      "observed_at": "2026-12-11T19:56:29.219565+00:00"
+    },
+    {
+      "run": "20261211T165612Z",
+      "observed_at": "2026-12-11T16:56:12.620191+00:00"
+    },
+    {
+      "run": "20261211T130452Z",
+      "observed_at": "2026-12-11T13:04:52.356627+00:00"
+    },
+    {
+      "run": "20261211T094200Z",
+      "observed_at": "2026-12-11T09:42:00.393696+00:00"
+    },
+    {
+      "run": "20261211T093314Z",
+      "observed_at": "2026-12-11T09:33:14.851385+00:00"
+    },
+    {
+      "run": "20261211T093012Z",
+      "observed_at": "2026-12-11T09:30:12.921274+00:00"
+    }
+  ],
+  "latest_asof_events": 1841,
+  "conflict_policy": "reject same-time differing content",
+  "promoted": false,
+  "mode": "shadow data infrastructure, no price model experiment or accuracy claim",
+  "ascending_reverse_comparison": [
+    {
+      "cutoff": "2026-12-13T13:02:31.094238+00:00",
+      "same_content": true
+    },
+    {
+      "cutoff": "2026-12-12T20:05:38.536681+00:00",
+      "same_content": true
+    },
+    {
+      "cutoff": "2026-12-12T16:57:42.889847+00:00",
+      "same_content": true
+    },
+    {
+      "cutoff": "2026-12-12T12:57:26.600119+00:00",
+      "same_content": true
+    },
+    {
+      "cutoff": "2026-12-11T19:56:29.219565+00:00",
+      "same_content": true
+    },
+    {
+      "cutoff": "2026-12-11T16:56:12.620191+00:00",
+      "same_content": true
+    },
+    {
+      "cutoff": "2026-12-11T13:04:52.356627+00:00",
+      "same_content": true
+    },
+    {
+      "cutoff": "2026-12-11T09:42:00.393696+00:00",
+      "same_content": true
+    },
+    {
+      "cutoff": "2026-12-11T09:33:14.851385+00:00",
+      "same_content": true
+    },
+    {
+      "cutoff": "2026-12-11T09:30:12.921274+00:00",
+      "same_content": true
+    }
+  ]
+}
