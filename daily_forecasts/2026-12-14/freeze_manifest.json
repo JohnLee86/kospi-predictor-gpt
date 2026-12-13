@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14",
+  "base_date": "2026-12-11",
+  "count": 100,
+  "qualified": 0,
+  "frozen_at": "2026-12-13T22:09:50.741931+00:00",
+  "selected100_sha256": "4e6521fc2b8ca121da4872f174af1df0c8c7f5f3360bd7ddd430d6fafa63ad2f",
+  "cutoff": "2026-12-13T22:09:20.026959+00:00",
+  "model": {
+    "mode": "price_only",
+    "out_of_time_validated": false,
+    "promotion_status": "No profitable validated hybrid model yet; preserve baseline and mark experimental rankings",
+    "version": "price-baseline-with-context-audit-v3"
+  },
+  "source": "provider daily; regular-session certification unavailable",
+  "calendar": "XKRX and KRX official 2026 calendar; live holiday page inaccessible"
+}
