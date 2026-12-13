@@ -1,0 +1,55 @@
+{
+  "experiment": "calibrated_top10_probability_gate_v1",
+  "threshold": 0.55,
+  "validation_scores": {
+    "0": -0.003536231083834155,
+    "0.5": -0.0004220031808427237,
+    "0.55": 0.00014135184546319523,
+    "0.6": 0.0001165659358055817,
+    "0.65": 0.0001165659358055817
+  },
+  "results": [
+    {
+      "split": "validation_2022_2023",
+      "days": 491,
+      "threshold": 0.55,
+      "active_slots": 249,
+      "abstention": 0.9492871690427699,
+      "net": 0.00014135184546319523,
+      "baseline_net": -0.003536231083834155,
+      "paired_excess_ci95": [
+        0.0023660464624573807,
+        0.004985354237443616
+      ],
+      "absolute_net_ci95": [
+        -0.0004938549765088302,
+        0.0008127684376568232
+      ]
+    },
+    {
+      "split": "reused_final_2024_plus",
+      "days": 715,
+      "threshold": 0.55,
+      "active_slots": 450,
+      "abstention": 0.9370629370629371,
+      "net": 2.6030989128732828e-05,
+      "baseline_net": -0.0031809464500440615,
+      "paired_excess_ci95": [
+        0.0021166593756210667,
+        0.004359524665866822
+      ],
+      "absolute_net_ci95": [
+        -0.0005237320578795058,
+        0.0005993430687128326
+      ]
+    }
+  ],
+  "promoted": false,
+  "limitations": [
+    "Calibrator trained 2019-2021; gate chosen 2022-2023",
+    "Final already inspected, not untouched",
+    "No historical news/financial ablation",
+    "No verified market index comparison",
+    "Fixed ten capital slots; inactive slots earn zero"
+  ]
+}
