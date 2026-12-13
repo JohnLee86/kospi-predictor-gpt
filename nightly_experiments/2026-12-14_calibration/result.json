@@ -1,0 +1,42 @@
+{
+  "experiment": "isotonic_price_oos_calibration_v1",
+  "train": "2019-2021",
+  "validation": "2022-2023",
+  "final": "2024+ reused, not untouched",
+  "results": [
+    {
+      "split": "validation_2022_2023",
+      "days": 491,
+      "rows": 218167,
+      "raw_brier": 0.24812741290569265,
+      "calibrated_brier": 0.2472297051787332,
+      "raw_auc": 0.5164758216177684,
+      "calibrated_auc": 0.5188147912418565,
+      "day_block_brier_difference_ci95": [
+        -0.0014454252970662147,
+        -0.00041474416992999004
+      ]
+    },
+    {
+      "split": "reused_final_2024_plus",
+      "days": 715,
+      "rows": 302453,
+      "raw_brier": 0.24958713367201102,
+      "calibrated_brier": 0.24866561453202773,
+      "raw_auc": 0.5174824137153552,
+      "calibrated_auc": 0.5173161059955222,
+      "day_block_brier_difference_ci95": [
+        -0.0018152031416258656,
+        -0.0002098273577985095
+      ]
+    }
+  ],
+  "promoted": false,
+  "policy": "Raw ranking retained; calibration can create ties, no new picks or returns claimed",
+  "limitations": [
+    "No verified historical news/financial ablation",
+    "No independent untouched final",
+    "No cost-return improvement evidence",
+    "Saved OOS label timestamp availability not independently verified"
+  ]
+}
