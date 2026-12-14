@@ -1,0 +1,17 @@
+{
+  "experiment": "certified_forward_cohort_and_news_risk_stratification_v1",
+  "rows": 100,
+  "prediction_days": 1,
+  "certified_labels": 0,
+  "training_attempt_status": "blocked_insufficient_certified_days",
+  "required_days": 120,
+  "paired_news_ablation": "not trainable; do not fabricate",
+  "can_promote": false,
+  "limits": [
+    "Single prediction day; no meaningful date-block CI",
+    "Provider daily labels not regular-session certified",
+    "Groups descriptive, not causal or out-of-time performance",
+    "No licensed historical archive obtained"
+  ],
+  "next_morning_summary": "Forward cohort audit blocks uncertified labels; one-day news risk groups are diagnostic only; baseline retained"
+}
