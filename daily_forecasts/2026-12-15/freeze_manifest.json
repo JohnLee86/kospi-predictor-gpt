@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-15",
+  "base_date": "2026-12-14",
+  "count": 100,
+  "qualified": 0,
+  "frozen_at": "2026-12-14T22:11:50.199852+00:00",
+  "selected100_sha256": "56af89012b9a536cb61eeaacaf0519cc52e12e0efa9793ad9c26a741f5e5dd22",
+  "cutoff": "2026-12-14T22:11:26.737268+00:00",
+  "model": {
+    "mode": "price_only",
+    "out_of_time_validated": false,
+    "promotion_status": "No profitable validated hybrid model yet; preserve baseline and mark experimental rankings",
+    "version": "price-baseline-with-context-audit-v3"
+  },
+  "context_manifest": {
+    "observed_at": "2026-12-14T22:11:26.282063+00:00",
+    "companies": 300,
+    "events_seen": 9921,
+    "unique_events_total": 17538,
+    "english_events": 732,
+    "issuer_events": 22,
+    "issuer_registry_coverage": 0,
+    "financial_snapshots": 300,
+    "financial_with_values": 300,
+    "errors": [
+      {
+        "kind": "news",
+        "label": "031210",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "kind": "news",
+        "label": "047040",
+        "error": "HTTP Error 429: Too Many Requests"
+      }
+    ],
+    "historical_news_training_available": false,
+    "warning": "These events were first observed now. They cannot be used to replay an earlier prediction as if known then."
+  }
+}
