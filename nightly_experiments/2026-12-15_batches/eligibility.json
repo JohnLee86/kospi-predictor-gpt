@@ -1,0 +1,7 @@
+{
+  "input": 100,
+  "eligible": 0,
+  "experiment": "certified_label_and_availability_filter_v1",
+  "integrated_into_ops_runner": false,
+  "promoted": false
+}
