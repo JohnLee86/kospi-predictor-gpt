@@ -1,0 +1,9 @@
+{
+  "library_file_id": "libfile_ba32376aca888191ad981f42b427d074",
+  "name": "KOSPI_context_checkpoint_20261215_0200.zip",
+  "batches_completed": 6,
+  "companies_attempted": 300,
+  "request_errors": 8,
+  "promoted": false,
+  "tests_passed": 28
+}
