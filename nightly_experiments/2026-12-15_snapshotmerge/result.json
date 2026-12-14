@@ -1,0 +1,36 @@
+{
+  "experiment": "point_in_time_cross_batch_financial_merge_v1",
+  "cutoff": "2026-12-14T20:05:57.382089+00:00",
+  "source_snapshots": 890,
+  "latest_single_run_companies": 50,
+  "merged_companies": 300,
+  "runs": [
+    "context_data/20261211T093012Z",
+    "context_data/20261211T093314Z",
+    "context_data/20261211T094200Z",
+    "context_data/20261211T130452Z",
+    "context_data/20261211T165612Z",
+    "context_data/20261211T195629Z",
+    "context_data/20261212T125726Z",
+    "context_data/20261212T165742Z",
+    "context_data/20261212T200538Z",
+    "context_data/20261213T130231Z",
+    "context_data/20261213T170456Z",
+    "context_data/20261213T195626Z",
+    "context_data/20261213T220919Z",
+    "context_data/20261214T170516Z",
+    "context_data/20261214T170631Z",
+    "context_data/20261214T170738Z",
+    "context_data/20261214T170853Z",
+    "context_data/20261214T171008Z",
+    "context_data/20261214T171114Z",
+    "context_data/20261214T200546Z"
+  ],
+  "promoted": false,
+  "integrated_into_ops_runner": false,
+  "limits": [
+    "Observation time only; reporting period and original financial disclosure time unverified",
+    "No historical financial backfill",
+    "No predictive accuracy claim"
+  ]
+}
