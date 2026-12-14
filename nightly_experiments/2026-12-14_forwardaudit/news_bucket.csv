@@ -1,0 +1,3 @@
+group,n,hit,net,eligible,group_type
+6-20,48,0.75,0.0160897713875,0,news_bucket
+21+,52,0.5384615384615384,0.0025026350865384617,0,news_bucket
