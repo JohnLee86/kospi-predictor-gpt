@@ -1,0 +1,40 @@
+{
+  "experiment": "frozen100_open_close_cost_stress_v1",
+  "date": "2026-12-16",
+  "source_date": "2026-12-15",
+  "cost_scenarios": [
+    {
+      "cost_bps": 10,
+      "n": 100,
+      "net_return_mean": -0.023958765485999997,
+      "positive_fraction": 0.17
+    },
+    {
+      "cost_bps": 30,
+      "n": 100,
+      "net_return_mean": -0.025958765486,
+      "positive_fraction": 0.14
+    },
+    {
+      "cost_bps": 50,
+      "n": 100,
+      "net_return_mean": -0.027958765485999994,
+      "positive_fraction": 0.1
+    },
+    {
+      "cost_bps": 100,
+      "n": 100,
+      "net_return_mean": -0.032958765486,
+      "positive_fraction": 0.07
+    }
+  ],
+  "abstention_rate": 1.0,
+  "prediction_days": 1,
+  "promoted": false,
+  "limitations": [
+    "One provisional provider-label day; date-block confidence interval not estimable",
+    "No independent final split or historical news ablation; insufficient point-in-time history",
+    "Same-pool and market comparisons remain previous close evaluation; intraday cost comparison unavailable",
+    "No new threshold selected from observed outcomes; no validated improvement claim"
+  ]
+}
