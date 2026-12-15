@@ -1,0 +1,105 @@
+{
+  "observed_at": "2026-12-15T20:02:50.776249+00:00",
+  "companies": 300,
+  "events_seen": 11675,
+  "unique_events_total": 24897,
+  "english_events": 954,
+  "issuer_events": 34,
+  "issuer_registry_coverage": 0,
+  "financial_snapshots": 300,
+  "financial_with_values": 300,
+  "errors": [
+    {
+      "kind": "news",
+      "label": "003490",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "011070",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "353200",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "267260",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "033240",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "012330",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "181710",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "105840",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "006120",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "000640",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "128940",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "006340",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "006345",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "030190",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "008970",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "035720",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "005180",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "011780",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "historical_news_training_available": false,
+  "warning": "These events were first observed now. They cannot be used to replay an earlier prediction as if known then."
+}
