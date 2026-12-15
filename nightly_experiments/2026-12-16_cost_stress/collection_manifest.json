@@ -1,0 +1,50 @@
+{
+  "observed_at": "2026-12-15T17:11:53.574035+00:00",
+  "companies": 300,
+  "events_seen": 12124,
+  "unique_events_total": 24388,
+  "english_events": 906,
+  "issuer_events": 34,
+  "issuer_registry_coverage": 0,
+  "financial_snapshots": 300,
+  "financial_with_values": 300,
+  "errors": [
+    {
+      "kind": "news",
+      "label": "000810",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "031210",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "047040",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "375500",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "0126Z0",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "185750",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "news",
+      "label": "004540",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "historical_news_training_available": false,
+  "warning": "These events were first observed now. They cannot be used to replay an earlier prediction as if known then."
+}
