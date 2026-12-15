@@ -1,0 +1,19 @@
+{
+  "experiment": "frozen_300_rank_discrimination_v1",
+  "prediction_days": 1,
+  "n": 300,
+  "auc": 0.44669834307992196,
+  "spearman_score_return": -0.14663193425230475,
+  "top100_return_pct": -1.9803656253426485,
+  "remaining200_return_pct": -1.2351258365040578,
+  "abstention_rate": 1.0,
+  "promoted": false,
+  "date_block_ci": "not meaningful with one prediction day",
+  "cost_after_return": "not derived from close-to-close changes; see immutable per-stock open_close_net evaluation separately",
+  "limits": [
+    "Provisional provider daily labels",
+    "Descriptive single-day diagnostic; not validated improvement",
+    "No historical news/financial ablation or independent final",
+    "No post-hoc rule applied"
+  ]
+}
