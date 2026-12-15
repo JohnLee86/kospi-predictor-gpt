@@ -1,0 +1,8 @@
+{
+  "pool_count": 300,
+  "pool_up_rate": 0.24,
+  "pool_equal_weight_change_pct": -1.4835390994502546,
+  "scope": "same frozen 300 liquidity candidates; not entire market",
+  "market_index_status": "not independently verified",
+  "regular_session_verified": false
+}
