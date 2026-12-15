@@ -1,0 +1,38 @@
+{
+  "experiment": "regularized_three_return_price_shadow_v1",
+  "train_rows": 158126,
+  "rows": [
+    {
+      "split": "validation",
+      "days": 1232,
+      "auc": 0.5188419887218694,
+      "net": -0.0031740196747388275,
+      "same_pool_net": -0.004214879833144176,
+      "excess_block20_ci95": [
+        0.0007850831859283833,
+        0.0012749700222948878
+      ],
+      "abstention": 0
+    },
+    {
+      "split": "reused_final",
+      "days": 715,
+      "auc": 0.5176671329496193,
+      "net": -0.0034362719339396607,
+      "same_pool_net": -0.004418063954411828,
+      "excess_block20_ci95": [
+        0.0005513464699455874,
+        0.001392960432224018
+      ],
+      "abstention": 0
+    }
+  ],
+  "promoted": false,
+  "limits": [
+    "Previously inspected final is reused, not independent",
+    "No point-in-time historical news or financial ablation",
+    "Survivorship and provider session definitions unverified",
+    "No index benchmark; same liquidity pool only",
+    "Boundary labels purged; exploratory only; no deployment"
+  ]
+}
