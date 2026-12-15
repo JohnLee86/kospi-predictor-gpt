@@ -1,0 +1,47 @@
+{
+  "experiment": "two_day_forward_stability_and_label_certification_v1",
+  "days": [
+    {
+      "date": "2026-12-14",
+      "n": 100,
+      "hit": 0.64,
+      "net": 0.009024460511,
+      "abstention": 1.0,
+      "certified_labels": 0
+    },
+    {
+      "date": "2026-12-15",
+      "n": 100,
+      "hit": 0.22,
+      "net": -0.025958765486,
+      "abstention": 1.0,
+      "certified_labels": 0
+    }
+  ],
+  "risk_groups": [
+    {
+      "date": "2026-12-14",
+      "risk": false,
+      "n": 100,
+      "hit": 0.64,
+      "net": 0.009024460511
+    },
+    {
+      "date": "2026-12-15",
+      "risk": false,
+      "n": 100,
+      "hit": 0.22,
+      "net": -0.025958765486
+    }
+  ],
+  "can_promote": false,
+  "promoted": false,
+  "date_block_ci": null,
+  "limits": [
+    "Two dates cannot support reliable date-block inference or independent train/validation/final",
+    "No trained news ablation; no historical archive acquired",
+    "Net return uses recorded 30bps convention; provider session unverified",
+    "Risk groups descriptive; no threshold fitted",
+    "Market/same-pool results remain separate frozen close reports"
+  ]
+}
