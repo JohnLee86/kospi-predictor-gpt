@@ -1,0 +1,17 @@
+{
+  "date_kst": "2026-12-16",
+  "head_reviewed": "3f0aebf",
+  "active_model": "price-baseline-with-context-audit-v3",
+  "forward_days": 2,
+  "required_days": 120,
+  "promoted": false,
+  "tests": "12 passed",
+  "failure_review": "Prior AUC .4467 and negative score-return correlation; weak rank discrimination in declining same-pool environment. Causality not established. Unverified regular-session labels block promotion.",
+  "new_experiment": "Frozen100 cost sensitivity at 10/30/50/100 bps; no fitted threshold",
+  "next_morning_summary": "비용 민감도 추가 진단: 12/15 관찰명단 시가-종가 비용 30bp 후 평균 -2.60%, 기존 기준 100% 관망. 2일 전향 이력으로 혼합모델 검증 불가, 기존 모델 유지.",
+  "limits": [
+    "No historical news archive rights/timestamps verified",
+    "Semantic company linkage, translation duplicates and spam remain unverified",
+    "Historical prices parquet absent; no 10-year retraining claimed"
+  ]
+}
