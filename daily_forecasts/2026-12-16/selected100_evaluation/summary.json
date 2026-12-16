@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-16",
+  "evaluated": 100,
+  "close_hit_rate": 0.3,
+  "intraday_high_above_rate": 0.6,
+  "mean_close_change_pct": -0.6149495655225903,
+  "source_session_status": "provider daily bars; regular-session-only settlement not independently verified",
+  "promotion_blocked_until_session_verified": true
+}
