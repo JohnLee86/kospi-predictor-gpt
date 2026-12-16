@@ -67,6 +67,9 @@ def morning(date):
     qualified=int(top.recommendation_eligible.sum())
     view=top[['rank','name','code','close','probability','news_count','financial_available','recommendation_eligible']].copy()
     body=f'<h2>{html.escape(date)} 코스피 상대순위 100종목</h2><p>전일 마감 기준: {asof}. 상승 강신호 통과 {qualified}개. 약한 신호는 관찰 후보이며 억지로 매수 추천하지 않습니다.</p><p>실제 모드: {html.escape(str(top.prediction_mode.iloc[0]))}. 기사·기업발표·재무 스냅샷을 기록했고, 학습된 멀티모달 모델은 검증 전까지 성능을 주장하지 않습니다. 수집 오류 {len(manifest["errors"])}건.</p>'+view.to_html(index=False,escape=True)
+    from html import escape
+    for note in sorted(Path("nightly_experiments").glob("*/morning_"+date+".txt")):
+        body+="<p>"+escape(note.read_text().strip())+"</p>"
     packet(root,f'[코스피] {date} 상위 100종목 — 강신호 {qualified}개',body,[str(root/'selected100.csv')])
 
 
