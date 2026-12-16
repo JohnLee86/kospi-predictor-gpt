@@ -1,0 +1,6 @@
+{
+  "source": "immutable sent selected100.csv",
+  "rows": 100,
+  "original_300_feature_snapshot_missing": true,
+  "no_new_predictions_or_context_added": true
+}
