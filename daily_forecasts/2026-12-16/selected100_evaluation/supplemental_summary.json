@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-16",
+  "evaluated": 100,
+  "close_hit_rate": 0.3,
+  "intraday_high_above_rate": 0.6,
+  "mean_close_change_pct": -0.6149495655225903,
+  "source_session_status": "provider daily bars; regular-session-only settlement not independently verified",
+  "promotion_blocked_until_session_verified": true,
+  "market_index_change_pct": 0.5918116422224173,
+  "market_source": "https://m.stock.naver.com/api/index/KOSPI/price",
+  "market_session_status": "provider KOSPI index; independently certified settlement not obtained",
+  "same_pool": {
+    "pool_count": 300,
+    "pool_up_rate": 0.32666666666666666,
+    "pool_equal_weight_change_pct": -0.4885638921542227,
+    "scope": "same frozen 300 liquidity candidates; not entire market",
+    "market_index_status": "not independently verified",
+    "regular_session_verified": false
+  },
+  "excess_vs_index_pct_points": -1.2067612077450076,
+  "excess_vs_same_pool_pct_points": -0.12638567336836748,
+  "abstention_rate": 1.0,
+  "mean_open_close_net_30bps": 0.0018458430773122497,
+  "note": "Observed watchlist changes, not realized trading returns. KRX-only close/high unverified. No promotion."
+}
