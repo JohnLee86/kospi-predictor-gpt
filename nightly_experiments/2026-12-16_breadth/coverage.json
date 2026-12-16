@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-12-16T13:03:27.179753+00:00",
+  "companies": 300,
+  "events_seen": 1826,
+  "unique_events_total": 25894,
+  "english_events": 1054,
+  "issuer_events": 34,
+  "issuer_registry_coverage": 0,
+  "financial_snapshots": 36,
+  "financial_with_values": 36,
+  "historical_news_training_available": false,
+  "warning": "These events were first observed now. They cannot be used to replay an earlier prediction as if known then.",
+  "error_counts": {
+    "news <urlopen error timed out>": 31,
+    "finance <urlopen error timed out>": 16,
+    "finance batch time budget exceeded; missing": 248,
+    "news batch time budget exceeded; missing": 247
+  }
+}
