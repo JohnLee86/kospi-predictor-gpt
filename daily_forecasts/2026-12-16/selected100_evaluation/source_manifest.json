@@ -1,0 +1,2405 @@
+{
+  "retrieval_times_basis": "file mtime captured immediately after HTTP read; label_available_at in ops_history is cohort completion time",
+  "sources": [
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000080.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000080&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:04.381393+00:00",
+      "sha256": "65c5bd2017f8e96c2a8340da35310ac71efa2e7d6724cfbe6b8acbd6cca843fa"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000100.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000100&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:10.466831+00:00",
+      "sha256": "5fce3c439979eb31e17aebf39a64c0a39309a7e908a7fab5431398154711921a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000120.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000120&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:20.990900+00:00",
+      "sha256": "712fc33129e00c77bfbc15e15d4fe2ec32d6670f41d81c6fd083a38b42c4b432"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000150.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000150&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:09.202550+00:00",
+      "sha256": "809bfd2ebb06f7f94325a058cd9cddba191d8af0b5b23bf7e175f41709faad5c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000155.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000155&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:56.047852+00:00",
+      "sha256": "2c2959553efbeda78a5213191424ed01134133e260ebbf3fefa27e8c9f08d65e"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000210.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000210&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:09.249822+00:00",
+      "sha256": "e245ce673e4409f16f572b6321e4accb0644cef04349806d69666d90b5072fd9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000270.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000270&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:37.527523+00:00",
+      "sha256": "7975a42301065b37aefe5c8866629f443df2cf6e5ae5d374386409abb7e763e1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000370.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000370&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:38.661416+00:00",
+      "sha256": "c3abea8597709527e867127cd058623d0bdab347747017dc70009c9c0b68e2d2"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000400.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000400&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:49.986331+00:00",
+      "sha256": "6774ea8c77a15493bb65e28efb13792e5be55871b7aa4fb69b4c622994932e82"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000490.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000490&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:05.569720+00:00",
+      "sha256": "8a5f9eaeeefa3b24e78f73886d79cb3b853dca0429ec1e6961278f3c424d6537"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000500.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000500&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:56.046349+00:00",
+      "sha256": "5cd9fae06b3573a2aa55485e9222e5c95ca87778ed9c349759e31a172041c9a9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000640.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000640&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:37.522326+00:00",
+      "sha256": "2fab32832c653c3836db3c9a3ea2a99076bcd7235c5efeddb1b86388f3bee835"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000650.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000650&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:15.124404+00:00",
+      "sha256": "10719872692f2874cd1a47e9d10e393886dd4a61b1d897c4f7f323337d3c8c57"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000660.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000660&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:14.754386+00:00",
+      "sha256": "650fc11fccd333f2f73060cf2bc71692da51824638ef2031982be0d1f1a60919"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000670.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000670&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:50.000777+00:00",
+      "sha256": "d41bad66c60f7fda2015ecbae1dee778337a3dc80f21e7fdd94ce30ac2d8fd9f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000720.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000720&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:00.574228+00:00",
+      "sha256": "2081068f6dbfaa66d1bfaf63bcd17bcd7f33cb26cfc3055b9cf090ecc0570cee"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000810.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000810&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:55.969377+00:00",
+      "sha256": "d2a0362f4ea61671a37e9eb6065caa29bd8a23e1f8a9fe7e545ec89539acf300"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000815.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000815&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.447186+00:00",
+      "sha256": "573c5dd32ccc5fc2b3335dbc121e7b7c9add54d2b63bedce91f10a1613a38bee"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000880.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000880&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:28.229985+00:00",
+      "sha256": "2a0ca0c1ad625ed573bcd3d70adb441c8a5eb0fe900aaef734c08871e1f69fc4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/000990.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000990&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:28.149587+00:00",
+      "sha256": "e76bb13b0db16facabd1a092534777bcb6a2a1c6cd51a3b216dc42781f18cada"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001040.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001040&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:14.753945+00:00",
+      "sha256": "6838b2ed6d7c23bf0f281dc3ab228dd245efffbfc74ce648968576ca291738c6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/00104K.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=00104K&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:33.374542+00:00",
+      "sha256": "8f5b22f3d1761c9d296fade533637a56d78737cecac8ead3500c756ce3ce23f8"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001120.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001120&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:28.353236+00:00",
+      "sha256": "64d05dd80d9ffe2f77c6012889360a048fda317ca83b40f46dbdc8b630e594ca"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001200.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001200&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.465129+00:00",
+      "sha256": "15cb1b10bbd5649848d5fad277a69cd97c3b3e67b5785325340544a523981b2b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001250.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001250&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:49.989187+00:00",
+      "sha256": "f9f7d3dd891eed0e71ecfe86fcf3fac9a61bcc62f4eec14006844f72e0949360"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001440.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001440&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:00.411096+00:00",
+      "sha256": "8cbfeec5e22142a393e2a07ec96c27a8359469e0ed4bdde262d67b7c62b96879"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001450.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001450&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:22.765812+00:00",
+      "sha256": "f68c2a1cc6518f135312a54fa01b93aed0485c12d4df28b3bd4b1c7aa7f536c6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001510.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001510&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:03.174156+00:00",
+      "sha256": "e277d9662d00d0caadac1e709f618605dd624cb38ba3d802d57f51e67bf09cb3"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001680.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001680&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:33.416257+00:00",
+      "sha256": "595fc8f51a7139ca046ea152f5b0a8465b1ed11ecd31ab7428f50707404dee3c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001720.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001720&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:00.613632+00:00",
+      "sha256": "efde49e58c6475f60b303b34eb56136bea190173a2c1e2ab6a4410c430b5a7b6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001740.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001740&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:49.784939+00:00",
+      "sha256": "e207c265a568a499dfe7eb2f9dc56028ab21a4c3ed7e1ce3eaa628d2ddf2c6d7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/001800.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001800&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:00.571254+00:00",
+      "sha256": "545fb8d6c8c9269d20ab00b58ca5e54b1c96cdc7343d8601b0b905ceb650128f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/002030.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002030&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.452692+00:00",
+      "sha256": "8e3a9f718bfb832a464b7ab6268c210bd94a27e995326237bb6a2395ae5fbb2f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/002240.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002240&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:40.431131+00:00",
+      "sha256": "549e21b177d947d7a32f5002a341dd35c80b211b16a12f5bce68175e73f7392c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/002320.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002320&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:45.043927+00:00",
+      "sha256": "825e8f4a20f4b6feb6fb9ca1f5d6a27517b702aa5494fb323f8e906441120bdd"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/002380.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002380&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:33.375607+00:00",
+      "sha256": "050273017362f2e4a5f5e7ed313ed933bfd77405d2983002c687aa27d333ffc5"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/002710.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002710&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:49.960495+00:00",
+      "sha256": "47f72201fd811d4b99d2e8921bf4b170726a08552189797c24daf0e628f38286"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/002790.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002790&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.776781+00:00",
+      "sha256": "99d4450b9fb24d46ce67830f9a8b32edaae5b5340cd2df3f74fe3a5d539ea2db"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/002900.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002900&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:25.536301+00:00",
+      "sha256": "0a856a0d7bc62e8995f8027c9678c307113db9e86362ecbbec781c95d8a56712"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/002960.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002960&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:43.368615+00:00",
+      "sha256": "4f0d0b08f3d17af9e62be10c84623225561cc62d4c7feadfa32a6a41a1351600"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003030.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003030&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:55.166179+00:00",
+      "sha256": "8aa9cd617f09d57a8f41151bd48ae8d337b2eb4e93c821145e51403f35be191b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003230.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003230&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:55.965065+00:00",
+      "sha256": "7ec52f845ab636b8effaa791f4d439f3925c272d0ed1a8d70acb5c80ffaf98cb"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003240.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003240&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:31.480020+00:00",
+      "sha256": "5f89da4f64ce0df23530d17b4b60e4e6b07467663cbb3f27ecfc900262e564d9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003280.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003280&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:56.046036+00:00",
+      "sha256": "7fea93c1a671b8e4e09ec900ccfa7de3e72ed993f0c7434dccb99e9af0337a12"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003470.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003470&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:38.661416+00:00",
+      "sha256": "6fbed9292a6cbf516f40f8795b4bc4e307799fb79d026f97cd441b8769e33e6f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003490.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003490&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:38.616590+00:00",
+      "sha256": "972a84c94fcd2cf99f8cfb783e139f87ff23b51e977d33d54fc09b83f4ce4671"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003495.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003495&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:21.012310+00:00",
+      "sha256": "dd028dc01575faf2a43585d87c6fc5f56bfabae81efb52ab38787a629820281b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003530.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003530&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:03.209736+00:00",
+      "sha256": "0eeabca4e7a492d2b64b64a2cb096e2225341808fb4a166b89862b3e29f7b022"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003540.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003540&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:33.380269+00:00",
+      "sha256": "d92b427bb31c23e2180e57c69a7583c86a4377c748d40ff376498557d6c951c1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003545.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003545&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:45.043509+00:00",
+      "sha256": "edd00707e8a700e6ec9a8c4c40db928fd43f491e57e5c558b16ff882ee208209"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003550.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003550&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:28.182157+00:00",
+      "sha256": "1b7f09dac605f80ad710ced94ef1cbdcac18dce3c40d57826c7dd130ceb43a32"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003570.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003570&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:40.434185+00:00",
+      "sha256": "405de1823cac4993b236e47c1508e02cbc3e67133b3db4ef9cd8f86903497523"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003620.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003620&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:28.100290+00:00",
+      "sha256": "9936fa048f0b0da38c2a98c2e87a1002bc733ca828d9a990f7d05ce3e2e9f116"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003670.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003670&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:20.951262+00:00",
+      "sha256": "ab81d472b2c9884bce21c3ad5bfc61317a76e3afd48d9f85d8039bf7c78ff127"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003690.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003690&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:55.166179+00:00",
+      "sha256": "6b9c70ba53af757eb7f0a730ba21bd718a9facb7f3f946da1a0b2fcac9374e3a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/003780.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003780&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:00.411959+00:00",
+      "sha256": "88df1a4f448a7c58bd0c62ddb496104d2d8fcd6bbf1f330a526515459d89c12a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004000.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004000&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:35.173427+00:00",
+      "sha256": "1d799157798134be2b64d10136bcb235575e6d6f8c54858d1316cd9704c8b42b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004020.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004020&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:37.526699+00:00",
+      "sha256": "bfd9c6df3e2d118906072d1ba5d030c9c5e56d54c8b75e331aff079de69cfeab"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004100.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004100&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:13.393054+00:00",
+      "sha256": "1b0ae54f78ad2ac3dc5d66971bd6f169e66f784afa57eca45a01e9d34c0b2e18"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004170.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004170&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:14.752838+00:00",
+      "sha256": "aacec80c429fee574ac974bde9881b323b27b7817b75124b319da8addfa61c74"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004310.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004310&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:20.412088+00:00",
+      "sha256": "c072003976a6acf309bb07c7e11d0aad95719409f2763102eefb7c33ac8fbc80"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004370.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004370&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.410225+00:00",
+      "sha256": "628f0c5f7d4d119a7d7dc7955f8a0fe13d30ce0ad1ab520268174ab67f1f1716"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004490.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004490&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:21.008457+00:00",
+      "sha256": "61db940a795be95eeb4fcd3a13e7985a6e2873f2aba4418c078935815f66fa08"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004690.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004690&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:50.001045+00:00",
+      "sha256": "255db8aa7a0aa8e95780d5c723accaa71bda94b9fe93f89d700b0ca5a8ba6c36"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004710.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004710&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:45.044802+00:00",
+      "sha256": "7dfe9ae945988f6b2cf0b678376605dcc7b3a5aadc80048121a9cfcd33525d34"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004800.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004800&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:55.685258+00:00",
+      "sha256": "d378c972e6b6ab5ff74e5c821e238a58e64d362f8c25c7157b113398b6a5d382"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/004990.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004990&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:55.167766+00:00",
+      "sha256": "449cfff3f2e8fcdfaa9911aac8e7601843534fd54b200449ce560ceba01ce6d8"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005010.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005010&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:55.167766+00:00",
+      "sha256": "6261ec8f7134baacc923fa2fe992f12d4b82d78c433b6367be9cd4a0d2c6e25b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005070.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005070&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:43.326046+00:00",
+      "sha256": "7ee138ea0a09f43322efff0660b82de3466301cf20102ddedcf6c7db49f2aaa0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005090.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005090&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:00.439414+00:00",
+      "sha256": "004030f5939a8c314a72abd0e8fb160d7d6e1b0fa8fff1690bbb26a17f549462"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005180.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005180&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:10.465009+00:00",
+      "sha256": "7f594ef1f20a0bdf7bb36246e7cb163cfc5147ef21990636b42ca4867bf82201"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005300.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005300&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.728845+00:00",
+      "sha256": "bd6d056609cb942c570760e83ab7e9f1b5a988ce508f5d1af337678cecf5f899"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005380.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005380&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:49.998148+00:00",
+      "sha256": "41ecbd73543ac56f2ac7c1559fd3923d332e29c62f57ba14f7a88c163bef3ce8"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005385.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005385&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.409386+00:00",
+      "sha256": "06d4e422fdd87b38de612791a89de15f6e4bc175aa25b5c39f7f59edbf0c0dc9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005387.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005387&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.408016+00:00",
+      "sha256": "08703ef7c2e5b3df64ecf3e2901312b261fcf86264fab5751e4a427cd50abd6a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005389.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005389&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:28.228687+00:00",
+      "sha256": "03148c43252ab2fb54a019e6deed7f193700ad0c7d431d8c4c9a493bfa3e159b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005420.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005420&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:45.039490+00:00",
+      "sha256": "ca704224a586568095514ee280fa126f3a9bc254435c1dd22f3e9d6ed8ebc826"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005430.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005430&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:06.081171+00:00",
+      "sha256": "6a1ba86e69baa87de14d0f95ffdaab6f228a1abfb34e9ef883ec864739bce3f7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005440.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005440&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:05.523931+00:00",
+      "sha256": "fd79147c2ed35c5791d259f1829668491ec3c46e369256290c8204002681f1db"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005490.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005490&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.446788+00:00",
+      "sha256": "40576a0da901875e05fd52a2889b48028a539929574ce12d86508e51c0144295"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005500.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005500&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:15.242983+00:00",
+      "sha256": "c04fda04f2a323f9908288f7ecc29aaaf3d56b43424e49983962023e29b3c0bc"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005830.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005830&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:28.182157+00:00",
+      "sha256": "11de193ce34d733e7d46a0c06acd5d68ec2ba87ea75130ed65faf6db9c24a94f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005850.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005850&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:49.831728+00:00",
+      "sha256": "d3108bc65ceaaefb615fce990ac9cc9df48ab99ce83462de0d2a8b308e510d98"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005880.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005880&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.449914+00:00",
+      "sha256": "2e188f5a8d8909e1aa4aa2ed636120a06a926f2c8ceaaa40c7316329b5465204"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005930.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005930&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:56.003572+00:00",
+      "sha256": "e3436d0a27bab5f07e915da7a27834c8578c0b9fb16aa2634931e315a598498c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005935.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005935&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:03.126214+00:00",
+      "sha256": "5ae35bb38611615a5dae65babdbeed22ab9fa87c894e3c554d8f8accae467cf7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005940.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005940&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:21.869293+00:00",
+      "sha256": "13bc14b317ca2936c529940faaf45439d9eaba72bf300f8b524fbb46b931131b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/005950.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005950&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:15.128611+00:00",
+      "sha256": "f0cc67a87037b620d4c644b08982e2982ed67590638cc1ca451c6d57a5160b7f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/006040.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=006040&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:15.102140+00:00",
+      "sha256": "3628fb71ac8b3799021b5eb6d06675d01dd7f863efb05aa944a9fa82094aded5"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/006110.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=006110&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:20.407108+00:00",
+      "sha256": "8ec772d775d5dd8713353031e795908ec4abce0ba7f2aa0b42e9f1e5258cb16c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/006120.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=006120&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:13.393584+00:00",
+      "sha256": "96a38a61df0b603ce34a15570277881890795ddc071aaaaaa80de279f245863d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/006220.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=006220&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:35.173427+00:00",
+      "sha256": "a25d70204de00696a11b2b5b330da0085d9f91ef90b6aae32c670dc9088bf36f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/006280.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=006280&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:04.343811+00:00",
+      "sha256": "52cb5e45f98d4486a7049805ebf01b9f43ba1695c2f428d0d4e7ac490db21cab"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/006360.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=006360&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:05.569720+00:00",
+      "sha256": "33d314c8374f51623a99dfc495a1a31765c175712357d46dd835db339e81080f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/006400.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=006400&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:28.187887+00:00",
+      "sha256": "4faeb0c0c5588ebecadf58b9960689e8594c4ea58ac5b925d984485dc6530fc8"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/006660.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=006660&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:00.531958+00:00",
+      "sha256": "e602e4051121f7228260c7c9d9c078c333491c77f5ff1abe04100a0b377a5d00"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/006800.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=006800&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:04.298161+00:00",
+      "sha256": "0d95165b6a9806a479f01fb974ec0c767abcb7815cc7c3d5ed3ad158e0e53123"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/00680K.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=00680K&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:33.374954+00:00",
+      "sha256": "974d846335ba75b6037791755e2143579690089d357610ab752dd596ef0b01a5"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/007070.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=007070&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:21.827911+00:00",
+      "sha256": "120fdc17718aa6d73626d46e41251544702a7d998b1a662bcf3964957c3684e3"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/007310.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=007310&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:21.034070+00:00",
+      "sha256": "fed804af4a93f4d73aa496561bc7bc956b241bfefd888e222197aa7fa559904e"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/007340.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=007340&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:56.046036+00:00",
+      "sha256": "cbea5aa34e5b64ae6e6dd656002a4998df340a79de821248798578c2093011dd"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/007610.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=007610&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:06.176873+00:00",
+      "sha256": "daa587705dbb36607cef587ee5c486b35e4d5c8e627e1b77624e61d0b71203b3"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/008770.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=008770&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:55.170212+00:00",
+      "sha256": "04f125eb991e658de352ce3080c68ecbb6f36bc5c6c738e52288367bd20051d9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/008930.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=008930&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:43.408504+00:00",
+      "sha256": "fcfdfcbee7ba977e156f23fe5bb35e909bf0301751cfd450e71f5f8694c9f08f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/008970.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=008970&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:31.481035+00:00",
+      "sha256": "ec7d70d33d68fc5665d90fc75f87899e4699985ebf4b0d3c534efccbb728ae45"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/009150.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=009150&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:06.098244+00:00",
+      "sha256": "f4dde8a5dc74265871566dc6fd574d0e9e10134b6423047623f2eb3b88919000"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/009240.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=009240&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.466364+00:00",
+      "sha256": "55c2ca008bf00fdc89c61e7f6f954bb2def37838167fd1364c420d66f5bea271"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/009450.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=009450&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:10.465009+00:00",
+      "sha256": "43434148edba7e0c1b0ae9221cd49422073e58e541d6e3df0a17dc1b43fb8b7c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/009470.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=009470&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:00.327274+00:00",
+      "sha256": "453117350c461b832e29b58644a5a1b139dc4054ed5c56fc9632ab8edd36427a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/009540.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=009540&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:45.042714+00:00",
+      "sha256": "f6c52caf78804c4b0efa7bdeadcbe3860e6ea40c8f27409bfa283f5ca60d61b6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/009830.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=009830&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:20.410480+00:00",
+      "sha256": "c7878bc753b71620cb5074236361adca54f43988f1b96554f0468bacbe44e88f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/009970.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=009970&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:05.525524+00:00",
+      "sha256": "60f480504b2d0371fbc8cdee8e58c2fe3bcfe9e8ea9de503f4947aabd808f2b6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/010060.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=010060&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:22.763294+00:00",
+      "sha256": "6a029dfe4179c681829082914f92292bd1ebc6c196970a0be6c1c99204946162"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/010140.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=010140&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:25.572346+00:00",
+      "sha256": "cfce82892d87e5ede268142593138d5b1c0c2caa7c2b5ee81f63cb39f2f56b67"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/010580.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=010580&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:50.001045+00:00",
+      "sha256": "ded891a8b59a14072f218ceea5347fed72d2335da44ea22c8dffd3fc2fdc27a9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/010690.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=010690&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:50.389288+00:00",
+      "sha256": "dad9349e5acce2730c77750db71816ed366359798be6f9ae5c6beaf9845471e4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/010950.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=010950&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:55.767350+00:00",
+      "sha256": "1617be8102c99c025f1e8cb43b7aa19785d0eefc1e089153800b6157b57bed0f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/011070.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=011070&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:43.367720+00:00",
+      "sha256": "4fdb45307b264eb66b07613791867f972a900a510896c6e129c441c3d0499882"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/011200.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=011200&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:38.658732+00:00",
+      "sha256": "919c9be13fc78e51f691f5a07b9a4b6d13a2bb7f6370749ea021d590217103db"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/011210.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=011210&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:55.724562+00:00",
+      "sha256": "b4d129eb82e004aa86053f53b7cedb3035bb38efbf0137e7a04c9aa1642d6dd7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/011500.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=011500&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:13.405364+00:00",
+      "sha256": "5fbc5bf1e851f4a1350a8cf641d3ecd0ea295056091ab38a7d2b879bb3e3daff"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/011780.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=011780&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:04.298161+00:00",
+      "sha256": "07252423ab3b1aa4b8cf6189af99dc47215871a3c419375e548f7ca00741247f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/011790.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=011790&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:00.373736+00:00",
+      "sha256": "cf795686bbf311d32f2ead48f5c1373522d2812c39e9221ceaf16d07e108fe90"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/011930.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=011930&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:09.202550+00:00",
+      "sha256": "6ce9dd75bc96e63d759d60b559e81668d4699dd4e25b0a4d83f2d721d50d06f9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/012030.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=012030&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:31.521628+00:00",
+      "sha256": "0e3319eb9b128f6caef2852570a0e34130f9547e88e082bd0a13ea929caf78bc"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/0120G0.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=0120G0&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:13.404579+00:00",
+      "sha256": "809b836ed2c98915d8dcf59f725699cee1564d0fddef0c1ab9f22aad16b81a80"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/012450.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=012450&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:49.867850+00:00",
+      "sha256": "82fb091c44440b73684c770cc2e84336b5542a93de16b6601a7c7a120b50d867"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/012630.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=012630&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:55.170983+00:00",
+      "sha256": "ddbee1266eed13ebf4226c2a7273b1857a3f8b3e139e0e7e74d16eae76f85de6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/0126Z0.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=0126Z0&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:35.171833+00:00",
+      "sha256": "a5e4908490cadb64e5e0a258025fe856c615524bc201977951ef5a246ae74129"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/012750.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=012750&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:06.082330+00:00",
+      "sha256": "ccbacdaf08fd707dfab85e7da71078d434023ce981efb46ab5ccad69beda3362"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/014680.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=014680&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:06.039441+00:00",
+      "sha256": "93a41edbbba748ecea9d142f84aa66efe67b8c2d926e5f1356e7324fecbd6dba"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/014990.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=014990&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:09.253277+00:00",
+      "sha256": "846098624fb2ef8cfff80bc71d88a82e98b099f46ff5ed36079b590403cea4f8"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/015760.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=015760&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:50.389288+00:00",
+      "sha256": "fd8761924e40c2910eb54e3ba11a01135cc09d994aba0c04485641e40a4ef6df"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/015860.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=015860&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:44.997615+00:00",
+      "sha256": "c3243f7b9c96b3b5587883cb9ab2a419a9286721fac5bc1e8f70faceaa2ae396"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/016360.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=016360&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.776052+00:00",
+      "sha256": "881be1fcfcffccf7387abc4a45193f22772930762120b526c37f91f08d39770c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/016380.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=016380&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:40.429218+00:00",
+      "sha256": "015ebe8c8ba00af834d9a92ff4f31008d7a594758df4d98f46b2d11a03536fca"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/017670.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=017670&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:31.438426+00:00",
+      "sha256": "6f967a1820864a69353d795738b74964d8277e221b981985170a2a93facbaef8"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/017800.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=017800&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:55.968659+00:00",
+      "sha256": "a619835268189cde6e6e0ea7e1c4a55097af33db736b91601b1d18821dd30ec0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/017900.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=017900&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:25.610298+00:00",
+      "sha256": "651cdd339e7ab186acc38289e5152d0d7ee5d7c4c238a6aa9850d0abbac60bbe"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/017960.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=017960&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:25.568866+00:00",
+      "sha256": "7eb701485f56862fdb9f668563f5ea3b2fe85782d757cc91c877927161da89ab"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/018670.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=018670&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.449210+00:00",
+      "sha256": "a64005fb4e5ab08796f2bae1d4740183f2a31844e472eb32b8e068d32d61b7b9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/018880.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=018880&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:33.698059+00:00",
+      "sha256": "fcbb0108efbf0ce553d03d8f5faab55194d788ded5a19ba5b160b1e474be86e6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/019170.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=019170&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:20.453141+00:00",
+      "sha256": "84fd87f4c84e89fd61d21175a272ef4a7136445eca14e5386369779ebb0a5891"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/020120.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=020120&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:56.045211+00:00",
+      "sha256": "256691a785d0b9286805e8da39c1eab68d73963979effb960b574390d9a19483"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/021240.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=021240&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:38.658732+00:00",
+      "sha256": "468ab6e4eb2fca48e3eddadd614dcd809d048a3561fc30eeb17ac476d5185d02"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/0220W0.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=0220W0&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:14.752838+00:00",
+      "sha256": "c3e0fbf67cbb5b1a3245614e28c36a26a8035ba97ee7416e2d0d740965a3aeaa"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/023530.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=023530&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.774857+00:00",
+      "sha256": "1aca4b527f7d6801b0e3982c9ac086405a28278c7ee190d273430096f2ab207b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/023590.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=023590&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:00.572514+00:00",
+      "sha256": "53b93c4f708558d6ada1b5f7278c1f274342916fab9fe2ed6577d18813b22ffd"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/024110.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=024110&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:14.755421+00:00",
+      "sha256": "7f3e8c1e7a951c574453ffcbbee2b33e40333175dbcd19e1bca78309d2971b88"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/025540.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=025540&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:15.102140+00:00",
+      "sha256": "0b533c19daf3199e3a45abfcdd2015f5a2941853e639648ec930fd058f78a9fb"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/026960.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=026960&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:20.411621+00:00",
+      "sha256": "fde41e48a434f8bca2c6c80608a9765e67474adfd96f5d8bb3eea726bf290bc2"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/028050.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=028050&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:06.082634+00:00",
+      "sha256": "d59377389a5ee23ae62582930639873f57bf987756bb477d1a0571208c4746ce"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/028260.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=028260&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:49.784226+00:00",
+      "sha256": "09926fe79b0d49c443afd3d4c797a3887e0fb8ee30a685c2ecc73e99c0af6d1d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/028670.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=028670&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.408840+00:00",
+      "sha256": "278b584e19a8c0f01e09a5fadd1fdb58c2650c3bed7064994cb289575e7b2f27"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/029460.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=029460&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:22.766176+00:00",
+      "sha256": "1d14042d32f1eaf00ac5070e002bbf14c545e9ab553c266760c38b462d195420"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/029780.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=029780&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.776781+00:00",
+      "sha256": "61adfcad60703fc19f3a8b1fce74d6a98757300dba8cfd01d28eda3c8ec0c9a7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/030000.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=030000&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:55.968155+00:00",
+      "sha256": "f127f22d3abf6cbfc21333155860afbebe6735d3befe92e761e3d11255ee334d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/030190.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=030190&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:10.417983+00:00",
+      "sha256": "889018d95b8d6202f0e2d1fb19e1ed74e79ab6f145b3247b637e99e022d3d799"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/030200.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=030200&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:13.410187+00:00",
+      "sha256": "238db3556d9ac4410eeafcd6b5566415361cd4552cbac2a313068190b57ddaf3"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/030210.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=030210&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:25.570265+00:00",
+      "sha256": "5916ecafcec468c847396598611c277bfe861f28f69230c887307125d9d98a06"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/031210.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=031210&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:03.167340+00:00",
+      "sha256": "ab21828e708defde67891e15b3273500ddb14f55e32307bec6113cf1d29d6fdf"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/032350.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=032350&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:56.045211+00:00",
+      "sha256": "08deabdd70b6fb8dd1eee3bac20a05e86d4e92b971fa76c7c5cd4adf5b574d67"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/032640.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=032640&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:00.571254+00:00",
+      "sha256": "9386ba727688d38858c4ac0086a86142435ac868ad787ff44fa56ee869c60d41"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/032830.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=032830&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:14.709338+00:00",
+      "sha256": "304610fe3b69420a2118da7bbb43500ea3700f2da622987c5ecabb5b4a2fe121"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/033240.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=033240&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:00.327274+00:00",
+      "sha256": "1f46daed4d65f6ca73556ac4f28da087fc42d7ab062f5907a40f13d00a83f514"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/033780.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=033780&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:40.431131+00:00",
+      "sha256": "fa3f9ccab9c2ce438b8c25c7f6f9071b395a80d6c2e6b9460ff3e7215b5c6201"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/034020.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=034020&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:45.042217+00:00",
+      "sha256": "5d1a0f665b9dc46457c35e0bcf8225c6cdd05cbadbc83499cc30c276fd51dfcf"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/034220.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=034220&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:35.132675+00:00",
+      "sha256": "dff276819c25c7676bcc46671b6155e96ac08d2995686e73c00ceeec7515c810"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/034230.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=034230&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:49.829229+00:00",
+      "sha256": "03192e5cccd25127919e95460e06cad73af494b9f6e77baea46a1dc5be5c85a2"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/034730.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=034730&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:00.529929+00:00",
+      "sha256": "3b53535b5029aa09967cb1637d1a9b605b0cb657a575240108550c8242896f47"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/035250.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=035250&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:21.869293+00:00",
+      "sha256": "4a4d0a84f36315ed3587777077baf9a40557d89599cace4518c485bc26b47017"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/035420.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=035420&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.773331+00:00",
+      "sha256": "33dc57e27eb5c4ecce5e29a11bc7c157cb2e1b87f7d3f83eb5991189644b4834"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/035510.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=035510&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:50.387323+00:00",
+      "sha256": "30e6a40514f3f6d58241b854e0a12a8669bda5cf112880f8215a1d270368080e"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/035720.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=035720&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:15.127338+00:00",
+      "sha256": "be27dfca7837c4115947b9f589ec03b1f838ae0498a29b655c39d2dc27ee7eca"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/036460.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=036460&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:56.078161+00:00",
+      "sha256": "701b26414a1c2a9f6bcdcc4605ad3237bcf9a04821f9209861b35aab4935ef32"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/036570.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=036570&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:31.438426+00:00",
+      "sha256": "a9c4b94a23c72127fe832b1ef2909c53a1327f16028ede3d340611a0f40d3872"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/037270.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=037270&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:20.418522+00:00",
+      "sha256": "ce9d0e1d9617a585aeb04bc55dafe89e23efaa1d7ad9f59307bc3528fa3a8265"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/039130.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=039130&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:15.060409+00:00",
+      "sha256": "0ed82ded3599d385590542c7fa5d1eaa89d2e429b707320705e375dbc041db8f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/039490.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=039490&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:55.923639+00:00",
+      "sha256": "dcfe2693eb94441762b9a6372a23cf23ffae8d757f631cf50f25f72c4f41971b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/042660.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=042660&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:15.127338+00:00",
+      "sha256": "902c248a30698f2e3962e1d96c97cecd0f1e6f306384fddb0ee1d276cff67d0f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/042700.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=042700&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:25.570265+00:00",
+      "sha256": "e8ab588aa67f7481babcb2a14386c257c50bc49fc85b92cbd8a5e8e372e56c33"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/047040.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=047040&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:49.827568+00:00",
+      "sha256": "a05f657b4a540381efdd5bb8caef25d184bcc561eb022d7a18abd61f6b4adff9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/047050.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=047050&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:00.572514+00:00",
+      "sha256": "791f1e3871a93ff9de45abf97eb762ee6dbc94b8383d009d3dff9f64e39a5cd1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/047810.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=047810&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:03.167340+00:00",
+      "sha256": "5f2368694bcc017a706447c681281cc3572cb7f1c9570c850d17efa29dec61d1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/051600.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=051600&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:04.343105+00:00",
+      "sha256": "147564ac2de5ff8ce04146c2a1ceb9f958e11ee7907a97369997b07a638ce903"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/051900.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=051900&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:04.343811+00:00",
+      "sha256": "394123b9d09b31d6557d432e7c8ecac47971d5efbc1f405d76562a6e1974baab"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/051910.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=051910&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:35.127445+00:00",
+      "sha256": "0498b1c9fdd608dd60611467d0514d5c6500a019746e192e90fd39c167a417db"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/051915.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=051915&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:28.148042+00:00",
+      "sha256": "f81e8d1bf382d3b86690a981e6c5a317c5e846c48961b86d4b3991ad8fb85c1d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/052690.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=052690&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:22.765428+00:00",
+      "sha256": "22431169a1de2f090a46d7055c14fe7bc2ecb423c0e71b3ce663e06cef3b4295"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/053690.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=053690&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:35.091102+00:00",
+      "sha256": "6ec865c2a0e5709b47881e1e116788216d3426ea21cbc552bfbc206ab3281d06"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/055550.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=055550&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:21.827911+00:00",
+      "sha256": "60fe8968e6bd0c703577bc2e2190987dcac144e0b51ffcba5b7f3ff0292ce8c2"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/058730.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=058730&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:40.432477+00:00",
+      "sha256": "8556e749396d9d69b38a3506ec9c69aebccfc4a673d5556fe17377471c26ef94"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/058850.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=058850&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:50.386379+00:00",
+      "sha256": "fb86c2b8066ec11868f43e6a207edca6727376d22c53b564b9e2fcdb4ff45485"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/064350.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=064350&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:20.990077+00:00",
+      "sha256": "82518f54fd720ffa85d7463d6844ffe1bb2a2ac13733dad2fa38fe47c5f82660"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/064960.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=064960&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:20.368722+00:00",
+      "sha256": "4bfd0e284f7da287c11f67b45f2bc95880301d1410d6a254e3b766db3a9e9853"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/066575.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=066575&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:55.767350+00:00",
+      "sha256": "20d888d365115b5528eabaf84312ec2b785ec8f59b075c0ec8705177c2bf5dc6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/066970.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=066970&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:05.564684+00:00",
+      "sha256": "9c83444528f0b1be4657292c59b8c5201e4243a7287e81d4d58517353c38c325"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/068270.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=068270&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:33.380596+00:00",
+      "sha256": "2f0cc9adea8e53b03bb7c10cccaaa2e7868492f23c8c44fcedf9b3a023a2f3b4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/069260.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=069260&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.449210+00:00",
+      "sha256": "96cc6122955aa7d7b73a5e1979a4676b5ab421145373f83fa1cdd95cb06b474b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/069620.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=069620&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:40.384471+00:00",
+      "sha256": "38b75a3a4f47fb8fe8692e83b4ab31eea34d6b97b539074fdf0861121eeb3ff4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/069960.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=069960&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:14.755421+00:00",
+      "sha256": "4f61cb441ad2c6e0c66117ffd5a055b1e81c81ea0bdf452650e3b1991caf82d1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/071050.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=071050&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:21.908718+00:00",
+      "sha256": "ea88c307f875d5ed73dbc8a75f7286cb6038007cf72e10d1bca515228f155257"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/071055.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=071055&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:03.127333+00:00",
+      "sha256": "d974c71bb0fdf1b70395507adbe866981b8efa4e8ff4eb4f746afa781dba56d4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/071320.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=071320&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:15.126544+00:00",
+      "sha256": "c9f29c7754b0fafb2101dbd6dc70348488e190facde9753aa6b94be0784d65cb"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/071970.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=071970&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:22.764665+00:00",
+      "sha256": "e39a24214b7eb6baedf54542390e4aa52411fbbb8e221b407dca977babe1dcac"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/073240.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=073240&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:15.081313+00:00",
+      "sha256": "161f1c6004740d327e358cd7bd7e24003960ff07795e45341abeff7a804a1b09"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/077500.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=077500&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:33.697618+00:00",
+      "sha256": "6366ce5107fd4c29cf2a9bf38a36fc75a9ab9209321defff4722ccf048deed4a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/078930.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=078930&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:09.249822+00:00",
+      "sha256": "b310889e32da4bac7a0f29b08e0c314646a9fb95fc95857dc38505cb4d039bcb"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/079160.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=079160&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:10.466116+00:00",
+      "sha256": "efccf04320dce2988050cb2c37a8fc6f4c0ad1a70180bc59642bacb8fb97a817"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/079550.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=079550&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:55.923415+00:00",
+      "sha256": "04348f14b934c1e8db17ce1e76b7e66a7b6344998d246d549b7bf5ea53216571"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/081660.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=081660&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.465129+00:00",
+      "sha256": "1c36c6a97fdb1c15c5a53c0fad59fa0f96e8754145cb43150602fcaece955489"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/084670.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=084670&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:31.521628+00:00",
+      "sha256": "cb92f7b217ff99f12f156588e1dd1703965a93786f420ab56344dcdd6819b6bb"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/085620.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=085620&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:09.240932+00:00",
+      "sha256": "cb39b98167be9d241f519fcae0a383ff6bb6e1111bb5eaf5aefece86c2078a94"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/086790.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=086790&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:15.100408+00:00",
+      "sha256": "414dc71a9363f6bbbeeee9d329fdbdb93359fd5873430d9ea988d44841893d43"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/088350.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=088350&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:21.829494+00:00",
+      "sha256": "2aca854bbc17767c179ee1111bb519f40b05e260454946b6d68baf14f54b8f8a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/088980.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=088980&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:40.431131+00:00",
+      "sha256": "be1827f477d58cb12d1d217c9e1f099ffa54201691648f23d68084e01d4ade13"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/089590.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=089590&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:55.724562+00:00",
+      "sha256": "0b974c4b2e698c3c6d9be7951f4e5ce115c3b00cab1d56bfde9cd0160cf17290"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/089860.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=089860&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:43.326046+00:00",
+      "sha256": "845afae0ed9f980b5cf9575f03485700f593dd9323b0a1d91f86213219c3b4ae"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/090430.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=090430&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:15.020145+00:00",
+      "sha256": "26873595e9845827af6239ba51caf09245fb0a09094aebaf294e35526eb742b1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/090435.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=090435&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:28.146800+00:00",
+      "sha256": "c240287b82892dab964abf51a2b9df195ff0e2915b2226715236c4ea5423f60b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/090460.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=090460&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:43.326046+00:00",
+      "sha256": "af379f79dd4ab196dec5101056d1b22c07cee8ca6e13e4efe85ebf25cb69d7b6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/092200.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=092200&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:25.535680+00:00",
+      "sha256": "a8118284cb13b3e5a4a345a34a489dc1460f49233a7816ccac3951c613071308"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/092790.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=092790&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:20.992213+00:00",
+      "sha256": "fac5cdc2fd8b5db7fead57873c0251017e8db4d17923318886bd3a2849aee4df"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/093370.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=093370&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:50.385416+00:00",
+      "sha256": "19419de3c2177228cf95e5494a4c7864711deec69477209ec51cda83b70b53b3"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/096770.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=096770&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.773331+00:00",
+      "sha256": "e3ac98fd0d168b3ed17433fd46615cf1a78f5c448895d385411b4146cfa5bbcf"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/097230.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=097230&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:22.763294+00:00",
+      "sha256": "e75a7c01817aebddb19205129c28d5627e9be87b7163a7f545773926f3eae7a0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/097950.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=097950&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.364067+00:00",
+      "sha256": "d2eda47b9e37e7641585a01c1e3f90e118d31f4da2682815f6a6aed9123d2af0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/100090.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=100090&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:50.387229+00:00",
+      "sha256": "bc710ba67358510058a460c5eba977395ab092176f0ed001aaed7904d6ef3723"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/103140.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=103140&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:35.128175+00:00",
+      "sha256": "d2ba9888e384fa6c92313cbd9de781e35d27aa28437fc56e33a68a3f4c80deb4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/103590.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=103590&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:55.725202+00:00",
+      "sha256": "c521e8c77c1ce433af462dc9a6b66c88d19356fca237609955d90eb25aa6fd95"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/105560.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=105560&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:14.763520+00:00",
+      "sha256": "731a8205e910fe349bad2c1ca88f2fcfa737c963ee5a16cee5bf8476b048ebc0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/105840.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=105840&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:43.366857+00:00",
+      "sha256": "b6f09ce47de867d400145b68b1a1aef1675ee278e204a7b3e882b6bfa8b648d2"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/111770.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=111770&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.448587+00:00",
+      "sha256": "4d4c8de7b561bb8454c6e05bb5d7b439296a175a3c44e47397b0ed2a09e9d153"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/112610.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=112610&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:20.368722+00:00",
+      "sha256": "c09c0ec16098411e8a727d1bbd35db3b9028c50cb3558d693b76c8fdb8e1c089"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/114090.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=114090&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:38.658732+00:00",
+      "sha256": "26a227e0a69db4009c56d9b416a0b65028a4f4d76cb3dabcf8c525af78d09de7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/120110.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=120110&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:35.131712+00:00",
+      "sha256": "6b7c913451eb748924e91ebf8adb52728b8d9db3dc0a25c2ecd9164c70fe4232"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/123690.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=123690&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:09.247706+00:00",
+      "sha256": "71dd6d2086bf84e6b7e51f15b3a5b882b2d6ccabe9e679e2539b848406889f96"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/128820.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=128820&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:13.391939+00:00",
+      "sha256": "c788ef8ad77cf5b4220829b23824b132db9d84b7161949592148dd8a099b611f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/128940.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=128940&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:10.465009+00:00",
+      "sha256": "f45ab3a5347a04511f294c9656228d110fe53c893e8db83839b44bf0dec9bd06"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/138040.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=138040&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:03.267558+00:00",
+      "sha256": "1f28fe0cbd9d65f8fe8f6b6a38c95e8d156a895dc2a877a78d64830e39c8f3ea"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/138930.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=138930&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:28.146800+00:00",
+      "sha256": "06fb323e15da73e5894a7e7c223acbeb60b1cb7cb2b634415e4d7e7e6fbd83ad"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/139130.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=139130&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:21.787800+00:00",
+      "sha256": "50f06454b17c3e3b0524f664cd3361b9f9c082e8f858e76d800e1441099d88f4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/139480.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=139480&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:33.335623+00:00",
+      "sha256": "5d7d912c3c6eb8fc8fe7d6cca4df9df05058070c9dee3a449804b763c92fbab4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/145720.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=145720&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:06.080077+00:00",
+      "sha256": "808e08c228894bb19cbd8ea145ba42f48f6eda357fe42c97536325794c2d99c2"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/161390.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=161390&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:22.764665+00:00",
+      "sha256": "637228103b101045fe9a70f4e75c43f061e7f82f3ecea76a68ce5b5b276ab68b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/161890.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=161890&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:31.519834+00:00",
+      "sha256": "2dcdbed49325dac6790b8dd484e6000e7b66faccfce169edb3e1ccd832decf2f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/175330.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=175330&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:28.228029+00:00",
+      "sha256": "16966e89e47230150f962b59fc9569470bdef4ba25bd5f1d01baf83cb80ffa3a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/178920.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=178920&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:50.388664+00:00",
+      "sha256": "12f4643ce0e9b9c354da1329de8e8dfc29bdd398433c16248c71bd25ab8b6ea0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/180640.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=180640&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:55.995854+00:00",
+      "sha256": "e785a7c67c23e5ddd0787cdee96cda6644b02c20a333153e548f2c83ceaf1cb5"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/18064K.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=18064K&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:15.125657+00:00",
+      "sha256": "5f28e175dbd7e2ec2baf43a61ea6e9f45c1e7718d171ae2e1f0c84bc6bdcfdb3"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/185750.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=185750&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:04.340126+00:00",
+      "sha256": "761d32dcbbbfd980edb67ea89447fbb8a0594eec655c8f783376619137fc3e7f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/192650.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=192650&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:22.762011+00:00",
+      "sha256": "066db6ec930f5e456d64ad2b67f6a2e9a90f793c07e9ae23b6a01accec39629e"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/192820.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=192820&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:00.366317+00:00",
+      "sha256": "841e692cb0f409fff0ebfa2ec0eeab64be74271e58ae837161a5282b1830e618"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/195870.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=195870&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:33.697618+00:00",
+      "sha256": "0d7136e7775846eff659c38c15e54ce90c8af67441b250113a8997587594dea8"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/207940.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=207940&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:49.830018+00:00",
+      "sha256": "f4bc8bade8ee836e2beec64bbce99d63699f474679bfec98a8c55f5df44aff4a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/214320.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=214320&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:28.228687+00:00",
+      "sha256": "ad006962cde04112d2da172247f1980f930d3dc1126795fd029992359bb36cee"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/214420.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=214420&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:28.148677+00:00",
+      "sha256": "0372df4b900a29d3893aa9b2a06bb5994b8823954fd54977d1364ce6f9864f4c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/241560.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=241560&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:49.960495+00:00",
+      "sha256": "e461c94d3b1fa82bc64d99c10d3826c74973fd58e22511870261b9a4d2b90087"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/248070.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=248070&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:37.524932+00:00",
+      "sha256": "1d8ab14dbba2313457af26ffd7de671dbc7c06efd521cb1db91490ca4178573a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/249420.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=249420&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:50.426202+00:00",
+      "sha256": "ad2baa3fac0cc1872e267e76f883cb23ee761190b5b55fdf3412e6f9bbd3a88e"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/251270.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=251270&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:45.040697+00:00",
+      "sha256": "659e55aec5aca06f7935d627c3bf485f213de4c1d36e2ab5870c30a85c1a792a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/259960.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=259960&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:43.406864+00:00",
+      "sha256": "db43ec80fa8ab0d83b46b3982699d55c4650f6d1f65fbbc228bb5287a7d3a731"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/267250.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=267250&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:49.830018+00:00",
+      "sha256": "9fc121d240b37ff2fd926dab9c203b9ffa99c6ef0d61b0238082f86eb0dd5f1d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/267270.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=267270&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:55.685258+00:00",
+      "sha256": "423a1d8f96e6baf78c7aeb71e3da893a5a8bfc89aee257e278c5a9274bc7ee79"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/267850.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=267850&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:21.827911+00:00",
+      "sha256": "238b3bae0a6879a38837f57197f0ae53db2ce4e5f49559bc26ca7c2be3771638"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/271560.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=271560&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:55.205666+00:00",
+      "sha256": "fba5dd5d833145e03b3dec63bcbed0fed2fd45846070137dcfdca95fe8f07d63"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/272450.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=272450&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:10.466116+00:00",
+      "sha256": "532dcdc5815309fc1b72bc9871c8df0c3f0cde0218ae1cfda6eeba926fe33f97"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/278470.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=278470&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:25.528516+00:00",
+      "sha256": "032aaf6f9d77f5f54364300370086556701411e252ed7cc99afde932b66c3138"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/279570.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=279570&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:55.923639+00:00",
+      "sha256": "5ef74675bcec0d55e0faf1ebcead8de13a828bf94d5fc3f480f5993d9d50b4ba"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/280360.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=280360&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:38.658732+00:00",
+      "sha256": "506102b4f88ed50c5f6eae738e3547ce7d7f3e7557b2f2bcdd711159b9def7c0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/282330.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=282330&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:37.525028+00:00",
+      "sha256": "3e78acf6da653f439c0fa869eafdf601015092aeba2169e2b3ba1ec6526e27d8"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/294870.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=294870&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.363479+00:00",
+      "sha256": "bae517576df2c3184eeadd7b3f83715dae6300beb6ef9cfd6adf3266bfa98d0f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/298020.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=298020&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:15.059990+00:00",
+      "sha256": "b3cf8eb8bf0f289cae624c51fe66da14e010afb920c112ddcb5d0a27a89a1d0e"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/298050.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=298050&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:31.479194+00:00",
+      "sha256": "74b2ef5364919868f55c85914fcf1b03d30fd7f338ca40afd76158b61fdf36e1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/298690.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=298690&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:20.991791+00:00",
+      "sha256": "408a20a66804bb64f542ff223f7bb4cfd5c7d7f92131bf15dcac8f4be9ea845b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/300720.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=300720&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:33.416257+00:00",
+      "sha256": "db182d5ef59dea0ca0946a4ba9e2cd31488037ea77ef559968b4897f792b5f05"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/302440.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=302440&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:05.567140+00:00",
+      "sha256": "31e984eb026ee7b6018daf0d9cedc15d85d31a44927d58bef63c22a80d1466cc"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/316140.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=316140&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:28.267646+00:00",
+      "sha256": "5f4adbf3860bb491bd06fb271c1857a0eb7216be51ebb0d90a1b94db9efcf21d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/317400.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=317400&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:55.686226+00:00",
+      "sha256": "78b5bc72c095c2b707fa42e81eef0d222d21f39b03c669c7d84c3fb6220cf7fb"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/323410.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=323410&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:03.209736+00:00",
+      "sha256": "b77faa817cec784e8d2f6e472ab91e61fa0e84eea04ad4b7f9431c5a58fb8462"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/326030.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=326030&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:05.523931+00:00",
+      "sha256": "170f6fb269af21c4f4f50c9416384c36d52a53889e6a6e4d4ee481595b77cf7b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/329180.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=329180&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:37.522807+00:00",
+      "sha256": "dc97fac9749abd407ea3751cd746a26ea810a0f268ef4731f0553da826d46183"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/336260.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=336260&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:09.248935+00:00",
+      "sha256": "98f3b862fa958a627b6cd6ab3f604e6d6bb654753aab0ab8979f30aed81b071d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/352820.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=352820&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:04.340126+00:00",
+      "sha256": "5b94c1d0b08dbc320699765d945d016b1c06a8021818608e06914aff4ebbf0e1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/361610.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=361610&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.728845+00:00",
+      "sha256": "fb3d642633ea57bdf0bb6ff393a5b0650b9b149ce20fc83ddb07b76cb23e6d64"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/373220.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=373220&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:33.696583+00:00",
+      "sha256": "7e2e5cc69bcb9355e72c586e7cba05f6fb9e86d78568827174c08f5a3919a0e2"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/375500.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=375500&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:38.658732+00:00",
+      "sha256": "28dc32c324547bb30ac115053cd9d98466a0d4d6a54aa4b5e7eeae132155ec35"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/383220.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=383220&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:55.164188+00:00",
+      "sha256": "cfd3a30fcfa415f16b9a4d579849685191aeb3e79b6d82589eed224c28013dae"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/395400.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=395400&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:13.355983+00:00",
+      "sha256": "fc4f086451bfd9fea80249b47844bdcf0297912b305a777f1525d89ef4999fa6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/402340.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=402340&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:05.604939+00:00",
+      "sha256": "b9590079778e2a49e97b869bcbc6d688d665802c45f42982c4d15a529797e443"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/439260.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=439260&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:06.037686+00:00",
+      "sha256": "d10f8e63e80c1e329b2333dad038f4ffecb54e1f4d62e674aeb18796b45950c9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/443060.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=443060&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:13.391939+00:00",
+      "sha256": "ce58b6bc5f6d759b2df4838b525959d68b873fc08c20205ab204bd0a8c55ad7f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/450080.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=450080&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:40.431131+00:00",
+      "sha256": "1133f599a9c12cab2d34d2794511cf863bb1c0b7f468115fb6ea9b3c3a9e20d6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/454910.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=454910&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:04:00.370357+00:00",
+      "sha256": "b78383cf3f2727000f62898a5be256676a373e177a3d211b95326cf217d813a7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/456040.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=456040&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:28.146800+00:00",
+      "sha256": "aa983b4bccc52067304b403cf62921ecfcfc4d02a3cb912c890a5651a1ca4683"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/462870.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=462870&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:37.525028+00:00",
+      "sha256": "354d348f8f85f13443bc214d79ec20942a86f97afecb462a93599fc1ac546ff1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/475150.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=475150&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:15.059990+00:00",
+      "sha256": "0a1c84bf8538cf06eafc50b618b6a0363af101b38945e79579ac655a6f017101"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/483650.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=483650&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:15.100408+00:00",
+      "sha256": "8bfe685c39c1f0efba2296416707655b1dbc0f2e27eab8a9b967da8c74b7b24e"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/489790.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=489790&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:03:37.520458+00:00",
+      "sha256": "3f8b9292ae08f4d1432180f25ac36cc3e2b3f085a1f8d2982bee4aa4e0e47f29"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/comparison_raw/499790.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=499790&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:02:10.651936+00:00",
+      "sha256": "9a42d80442b52d0116a1dbf1f0d7a14a6804a9ee1ffad5832cfa17737a7a9c7f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/000370.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000370&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:35.085088+00:00",
+      "sha256": "c3abea8597709527e867127cd058623d0bdab347747017dc70009c9c0b68e2d2"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/000660.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000660&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:16.775729+00:00",
+      "sha256": "650fc11fccd333f2f73060cf2bc71692da51824638ef2031982be0d1f1a60919"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/000720.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000720&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:57.970920+00:00",
+      "sha256": "2081068f6dbfaa66d1bfaf63bcd17bcd7f33cb26cfc3055b9cf090ecc0570cee"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/000810.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000810&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:51.780261+00:00",
+      "sha256": "d2a0362f4ea61671a37e9eb6065caa29bd8a23e1f8a9fe7e545ec89539acf300"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/000815.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000815&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:40.027739+00:00",
+      "sha256": "573c5dd32ccc5fc2b3335dbc121e7b7c9add54d2b63bedce91f10a1613a38bee"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/000880.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=000880&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:27.887379+00:00",
+      "sha256": "2a0ca0c1ad625ed573bcd3d70adb441c8a5eb0fe900aaef734c08871e1f69fc4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/001040.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001040&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:16.812149+00:00",
+      "sha256": "6838b2ed6d7c23bf0f281dc3ab228dd245efffbfc74ce648968576ca291738c6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/00104K.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=00104K&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:31.865776+00:00",
+      "sha256": "8f5b22f3d1761c9d296fade533637a56d78737cecac8ead3500c756ce3ce23f8"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/001120.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001120&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:27.887257+00:00",
+      "sha256": "64d05dd80d9ffe2f77c6012889360a048fda317ca83b40f46dbdc8b630e594ca"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/001200.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001200&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.575230+00:00",
+      "sha256": "15cb1b10bbd5649848d5fad277a69cd97c3b3e67b5785325340544a523981b2b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/001510.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001510&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.140550+00:00",
+      "sha256": "e277d9662d00d0caadac1e709f618605dd624cb38ba3d802d57f51e67bf09cb3"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/001680.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001680&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:31.821641+00:00",
+      "sha256": "595fc8f51a7139ca046ea152f5b0a8465b1ed11ecd31ab7428f50707404dee3c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/001740.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=001740&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.447186+00:00",
+      "sha256": "e207c265a568a499dfe7eb2f9dc56028ab21a4c3ed7e1ce3eaa628d2ddf2c6d7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/002030.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002030&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.575420+00:00",
+      "sha256": "8e3a9f718bfb832a464b7ab6268c210bd94a27e995326237bb6a2395ae5fbb2f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/002380.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002380&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:31.865776+00:00",
+      "sha256": "050273017362f2e4a5f5e7ed313ed933bfd77405d2983002c687aa27d333ffc5"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/002790.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=002790&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:12.372310+00:00",
+      "sha256": "99d4450b9fb24d46ce67830f9a8b32edaae5b5340cd2df3f74fe3a5d539ea2db"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/003030.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003030&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:53.157729+00:00",
+      "sha256": "8aa9cd617f09d57a8f41151bd48ae8d337b2eb4e93c821145e51403f35be191b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/003230.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003230&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:51.768313+00:00",
+      "sha256": "7ec52f845ab636b8effaa791f4d439f3925c272d0ed1a8d70acb5c80ffaf98cb"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/003470.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003470&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:35.077188+00:00",
+      "sha256": "6fbed9292a6cbf516f40f8795b4bc4e307799fb79d026f97cd441b8769e33e6f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/003490.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003490&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:35.074274+00:00",
+      "sha256": "972a84c94fcd2cf99f8cfb783e139f87ff23b51e977d33d54fc09b83f4ce4671"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/003530.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003530&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.138846+00:00",
+      "sha256": "0eeabca4e7a492d2b64b64a2cb096e2225341808fb4a166b89862b3e29f7b022"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/003540.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003540&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:31.868076+00:00",
+      "sha256": "d92b427bb31c23e2180e57c69a7583c86a4377c748d40ff376498557d6c951c1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/003550.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003550&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:27.888460+00:00",
+      "sha256": "1b7f09dac605f80ad710ced94ef1cbdcac18dce3c40d57826c7dd130ceb43a32"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/003690.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=003690&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:53.165888+00:00",
+      "sha256": "6b9c70ba53af757eb7f0a730ba21bd718a9facb7f3f946da1a0b2fcac9374e3a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/004170.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004170&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:16.813317+00:00",
+      "sha256": "aacec80c429fee574ac974bde9881b323b27b7817b75124b319da8addfa61c74"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/004370.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004370&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:39.987477+00:00",
+      "sha256": "628f0c5f7d4d119a7d7dc7955f8a0fe13d30ce0ad1ab520268174ab67f1f1716"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/004990.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=004990&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:53.158709+00:00",
+      "sha256": "449cfff3f2e8fcdfaa9911aac8e7601843534fd54b200449ce560ceba01ce6d8"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005010.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005010&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:53.158709+00:00",
+      "sha256": "6261ec8f7134baacc923fa2fe992f12d4b82d78c433b6367be9cd4a0d2c6e25b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005300.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005300&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:12.373468+00:00",
+      "sha256": "bd6d056609cb942c570760e83ab7e9f1b5a988ce508f5d1af337678cecf5f899"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005385.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005385&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:39.989734+00:00",
+      "sha256": "06d4e422fdd87b38de612791a89de15f6e4bc175aa25b5c39f7f59edbf0c0dc9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005387.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005387&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:39.985611+00:00",
+      "sha256": "08703ef7c2e5b3df64ecf3e2901312b261fcf86264fab5751e4a427cd50abd6a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005389.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005389&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:27.884331+00:00",
+      "sha256": "03148c43252ab2fb54a019e6deed7f193700ad0c7d431d8c4c9a493bfa3e159b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005490.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005490&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:39.987477+00:00",
+      "sha256": "40576a0da901875e05fd52a2889b48028a539929574ce12d86508e51c0144295"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005830.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005830&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:27.886027+00:00",
+      "sha256": "11de193ce34d733e7d46a0c06acd5d68ec2ba87ea75130ed65faf6db9c24a94f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005850.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005850&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.450835+00:00",
+      "sha256": "d3108bc65ceaaefb615fce990ac9cc9df48ab99ce83462de0d2a8b308e510d98"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005880.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005880&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.528496+00:00",
+      "sha256": "2e188f5a8d8909e1aa4aa2ed636120a06a926f2c8ceaaa40c7316329b5465204"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005930.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005930&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:51.755304+00:00",
+      "sha256": "e3436d0a27bab5f07e915da7a27834c8578c0b9fb16aa2634931e315a598498c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005935.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005935&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.179760+00:00",
+      "sha256": "5ae35bb38611615a5dae65babdbeed22ab9fa87c894e3c554d8f8accae467cf7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/005940.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=005940&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:22.121938+00:00",
+      "sha256": "13bc14b317ca2936c529940faaf45439d9eaba72bf300f8b524fbb46b931131b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/00680K.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=00680K&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:31.866668+00:00",
+      "sha256": "974d846335ba75b6037791755e2143579690089d357610ab752dd596ef0b01a5"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/007070.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=007070&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:22.120560+00:00",
+      "sha256": "120fdc17718aa6d73626d46e41251544702a7d998b1a662bcf3964957c3684e3"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/008770.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=008770&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:53.155964+00:00",
+      "sha256": "04f125eb991e658de352ce3080c68ecbb6f36bc5c6c738e52288367bd20051d9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/009240.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=009240&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.579277+00:00",
+      "sha256": "55c2ca008bf00fdc89c61e7f6f954bb2def37838167fd1364c420d66f5bea271"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/011200.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=011200&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:35.073256+00:00",
+      "sha256": "919c9be13fc78e51f691f5a07b9a4b6d13a2bb7f6370749ea021d590217103db"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/012450.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=012450&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.449050+00:00",
+      "sha256": "82fb091c44440b73684c770cc2e84336b5542a93de16b6601a7c7a120b50d867"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/012630.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=012630&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:53.158709+00:00",
+      "sha256": "ddbee1266eed13ebf4226c2a7273b1857a3f8b3e139e0e7e74d16eae76f85de6"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/016360.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=016360&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:12.415799+00:00",
+      "sha256": "881be1fcfcffccf7387abc4a45193f22772930762120b526c37f91f08d39770c"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/017800.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=017800&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:51.765355+00:00",
+      "sha256": "a619835268189cde6e6e0ea7e1c4a55097af33db736b91601b1d18821dd30ec0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/018670.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=018670&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.612446+00:00",
+      "sha256": "a64005fb4e5ab08796f2bae1d4740183f2a31844e472eb32b8e068d32d61b7b9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/021240.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=021240&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:35.084097+00:00",
+      "sha256": "468ab6e4eb2fca48e3eddadd614dcd809d048a3561fc30eeb17ac476d5185d02"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/0220W0.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=0220W0&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:16.733937+00:00",
+      "sha256": "c3e0fbf67cbb5b1a3245614e28c36a26a8035ba97ee7416e2d0d740965a3aeaa"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/023530.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=023530&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:12.417511+00:00",
+      "sha256": "1aca4b527f7d6801b0e3982c9ac086405a28278c7ee190d273430096f2ab207b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/023590.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=023590&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:57.972353+00:00",
+      "sha256": "53b93c4f708558d6ada1b5f7278c1f274342916fab9fe2ed6577d18813b22ffd"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/024110.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=024110&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:16.776237+00:00",
+      "sha256": "7f3e8c1e7a951c574453ffcbbee2b33e40333175dbcd19e1bca78309d2971b88"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/028260.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=028260&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.471726+00:00",
+      "sha256": "09926fe79b0d49c443afd3d4c797a3887e0fb8ee30a685c2ecc73e99c0af6d1d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/028670.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=028670&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:39.988789+00:00",
+      "sha256": "278b584e19a8c0f01e09a5fadd1fdb58c2650c3bed7064994cb289575e7b2f27"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/029780.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=029780&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:12.411339+00:00",
+      "sha256": "61adfcad60703fc19f3a8b1fce74d6a98757300dba8cfd01d28eda3c8ec0c9a7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/030000.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=030000&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:51.718900+00:00",
+      "sha256": "f127f22d3abf6cbfc21333155860afbebe6735d3befe92e761e3d11255ee334d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/031210.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=031210&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.143758+00:00",
+      "sha256": "ab21828e708defde67891e15b3273500ddb14f55e32307bec6113cf1d29d6fdf"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/032830.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=032830&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:16.774901+00:00",
+      "sha256": "304610fe3b69420a2118da7bbb43500ea3700f2da622987c5ecabb5b4a2fe121"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/034230.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=034230&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.404851+00:00",
+      "sha256": "03192e5cccd25127919e95460e06cad73af494b9f6e77baea46a1dc5be5c85a2"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/034730.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=034730&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:57.932092+00:00",
+      "sha256": "3b53535b5029aa09967cb1637d1a9b605b0cb657a575240108550c8242896f47"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/035250.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=035250&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:22.121938+00:00",
+      "sha256": "4a4d0a84f36315ed3587777077baf9a40557d89599cace4518c485bc26b47017"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/035420.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=035420&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:12.417022+00:00",
+      "sha256": "33dc57e27eb5c4ecce5e29a11bc7c157cb2e1b87f7d3f83eb5991189644b4834"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/039490.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=039490&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:51.718900+00:00",
+      "sha256": "dcfe2693eb94441762b9a6372a23cf23ffae8d757f631cf50f25f72c4f41971b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/047040.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=047040&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.586627+00:00",
+      "sha256": "a05f657b4a540381efdd5bb8caef25d184bcc561eb022d7a18abd61f6b4adff9"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/047050.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=047050&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:57.931789+00:00",
+      "sha256": "791f1e3871a93ff9de45abf97eb762ee6dbc94b8383d009d3dff9f64e39a5cd1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/047810.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=047810&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.179760+00:00",
+      "sha256": "5f2368694bcc017a706447c681281cc3572cb7f1c9570c850d17efa29dec61d1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/055550.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=055550&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:22.150927+00:00",
+      "sha256": "60fe8968e6bd0c703577bc2e2190987dcac144e0b51ffcba5b7f3ff0292ce8c2"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/068270.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=068270&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:31.860856+00:00",
+      "sha256": "2f0cc9adea8e53b03bb7c10cccaaa2e7868492f23c8c44fcedf9b3a023a2f3b4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/069260.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=069260&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.572637+00:00",
+      "sha256": "96cc6122955aa7d7b73a5e1979a4676b5ab421145373f83fa1cdd95cb06b474b"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/069960.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=069960&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:16.772626+00:00",
+      "sha256": "4f61cb441ad2c6e0c66117ffd5a055b1e81c81ea0bdf452650e3b1991caf82d1"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/071050.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=071050&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:22.149529+00:00",
+      "sha256": "ea88c307f875d5ed73dbc8a75f7286cb6038007cf72e10d1bca515228f155257"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/071055.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=071055&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.140550+00:00",
+      "sha256": "d974c71bb0fdf1b70395507adbe866981b8efa4e8ff4eb4f746afa781dba56d4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/079550.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=079550&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:51.768313+00:00",
+      "sha256": "04348f14b934c1e8db17ce1e76b7e66a7b6344998d246d549b7bf5ea53216571"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/081660.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=081660&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.572291+00:00",
+      "sha256": "1c36c6a97fdb1c15c5a53c0fad59fa0f96e8754145cb43150602fcaece955489"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/088350.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=088350&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:22.110637+00:00",
+      "sha256": "2aca854bbc17767c179ee1111bb519f40b05e260454946b6d68baf14f54b8f8a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/096770.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=096770&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:12.373001+00:00",
+      "sha256": "e3ac98fd0d168b3ed17433fd46615cf1a78f5c448895d385411b4146cfa5bbcf"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/097950.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=097950&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:39.987477+00:00",
+      "sha256": "d2eda47b9e37e7641585a01c1e3f90e118d31f4da2682815f6a6aed9123d2af0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/105560.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=105560&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:16.733969+00:00",
+      "sha256": "731a8205e910fe349bad2c1ca88f2fcfa737c963ee5a16cee5bf8476b048ebc0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/111770.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=111770&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:48.575230+00:00",
+      "sha256": "4d4c8de7b561bb8454c6e05bb5d7b439296a175a3c44e47397b0ed2a09e9d153"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/114090.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=114090&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:35.115628+00:00",
+      "sha256": "26a227e0a69db4009c56d9b416a0b65028a4f4d76cb3dabcf8c525af78d09de7"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/138040.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=138040&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.140550+00:00",
+      "sha256": "1f28fe0cbd9d65f8fe8f6b6a38c95e8d156a895dc2a877a78d64830e39c8f3ea"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/139130.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=139130&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:22.072301+00:00",
+      "sha256": "50f06454b17c3e3b0524f664cd3361b9f9c082e8f858e76d800e1441099d88f4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/139480.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=139480&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:31.865776+00:00",
+      "sha256": "5d7d912c3c6eb8fc8fe7d6cca4df9df05058070c9dee3a449804b763c92fbab4"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/175330.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=175330&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:27.886027+00:00",
+      "sha256": "16966e89e47230150f962b59fc9569470bdef4ba25bd5f1d01baf83cb80ffa3a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/207940.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=207940&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.449050+00:00",
+      "sha256": "f4bc8bade8ee836e2beec64bbce99d63699f474679bfec98a8c55f5df44aff4a"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/214320.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=214320&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:27.885363+00:00",
+      "sha256": "ad006962cde04112d2da172247f1980f930d3dc1126795fd029992359bb36cee"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/267250.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=267250&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:44.450536+00:00",
+      "sha256": "9fc121d240b37ff2fd926dab9c203b9ffa99c6ef0d61b0238082f86eb0dd5f1d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/267850.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=267850&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:22.071188+00:00",
+      "sha256": "238b3bae0a6879a38837f57197f0ae53db2ce4e5f49559bc26ca7c2be3771638"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/271560.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=271560&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:53.155772+00:00",
+      "sha256": "fba5dd5d833145e03b3dec63bcbed0fed2fd45846070137dcfdca95fe8f07d63"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/279570.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=279570&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:00:51.751692+00:00",
+      "sha256": "5ef74675bcec0d55e0faf1ebcead8de13a828bf94d5fc3f480f5993d9d50b4ba"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/280360.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=280360&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:35.075645+00:00",
+      "sha256": "506102b4f88ed50c5f6eae738e3547ce7d7f3e7557b2f2bcdd711159b9def7c0"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/294870.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=294870&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:40.025223+00:00",
+      "sha256": "bae517576df2c3184eeadd7b3f83715dae6300beb6ef9cfd6adf3266bfa98d0f"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/300720.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=300720&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:31.863868+00:00",
+      "sha256": "db182d5ef59dea0ca0946a4ba9e2cd31488037ea77ef559968b4897f792b5f05"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/316140.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=316140&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:27.842001+00:00",
+      "sha256": "5f4adbf3860bb491bd06fb271c1857a0eb7216be51ebb0d90a1b94db9efcf21d"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/323410.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=323410&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:09.138846+00:00",
+      "sha256": "b77faa817cec784e8d2f6e472ab91e61fa0e84eea04ad4b7f9431c5a58fb8462"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/361610.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=361610&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:12.417818+00:00",
+      "sha256": "fb3d642633ea57bdf0bb6ff393a5b0650b9b149ce20fc83ddb07b76cb23e6d64"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/375500.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=375500&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:35.028711+00:00",
+      "sha256": "28dc32c324547bb30ac115053cd9d98466a0d4d6a54aa4b5e7eeae132155ec35"
+    },
+    {
+      "file": "daily_forecasts/2026-12-16/selected100_evaluation/raw/383220.xml",
+      "source": "https://fchart.stock.naver.com/sise.nhn?symbol=383220&timeframe=day&count=5&requestType=0",
+      "observed_file_write_at": "2026-12-16T08:01:53.165888+00:00",
+      "sha256": "cfd3a30fcfa415f16b9a4d579849685191aeb3e79b6d82589eed224c28013dae"
+    }
+  ]
+}
