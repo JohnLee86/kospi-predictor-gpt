@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17",
+  "checked_at": "2026-12-17T17:01:57+09:00",
+  "calendar": "XKRX",
+  "is_session": true,
+  "official_calendar": "https://kind.krx.co.kr/external/dst/reference/11625/2026%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%8B%9C%EC%9E%A5%20%EA%B3%B5%EC%8B%9C%EC%9D%BC%EC%A0%95%20%EC%BA%98%EB%A6%B0%EB%8D%94_vF.pdf",
+  "official_notice": "https://kind.krx.co.kr/external/dst/notice/11637/%5B%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C%5D%202026%EB%85%84%20%EC%98%AC%EB%B9%BC%EB%AF%B8%EA%B3%B5%EC%8B%9C%20%EC%95%88%EB%82%B4.pdf",
+  "status": "failed_missing_frozen_list",
+  "morning_receipt_found": false,
+  "source_commit": "3892f74f6fa0d95c46ce65cfb91611426ad3aa8c",
+  "model": "price-baseline-with-context-audit-v3",
+  "command": "python ops_runner.py close --date 2026-12-17",
+  "error": "No frozen morning list. Do not reconstruct winners after outcomes.",
+  "label_available_at": null,
+  "evaluation_metrics": null,
+  "training_updated": false
+}

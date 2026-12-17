@@ -19,6 +19,9 @@ def main():
     root=Path('daily_forecasts')/a.target
     dest=root/'ensemble_forecast.csv'
     if dest.exists():raise FileExistsError('Forecast already frozen')
+    if cutoff==pd.Timestamp('2026-12-01'):
+        from calibration_guard import ensure_december
+        ensure_december()
     raw=pd.read_parquet('research_data/prices.parquet')
     quotes=pd.concat([pd.read_csv(q,dtype={'code':str},parse_dates=['date']) for q in sorted((root/'recent_inputs').glob('*.csv'))],ignore_index=True)
     full,excluded=merge_recent(raw,quotes,asof)
