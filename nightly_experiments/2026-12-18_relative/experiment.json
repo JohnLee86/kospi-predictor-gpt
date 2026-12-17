@@ -1,0 +1,6 @@
+{
+  "status": "insufficient_forward_history",
+  "days": 2,
+  "required_for_train_and_final": 120,
+  "auto_promoted": false
+}
