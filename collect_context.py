@@ -40,8 +40,11 @@ def parse_date(value):
 def clean(value):return html.unescape(re.sub('<[^>]+>',' ',value or '')).strip()
 
 
-def feed(url,source,language,kind,scope,codes=None,aliases=None):
+def feed(url,source,language,kind,scope,codes=None,aliases=None,issuer=None):
     raw=get(url);root=ET.fromstring(raw);seen=stamp();events=[]
+    if issuer:
+        from dart_guard import verify_channel
+        verify_channel(root,issuer)
     for item in root.findall('.//item'):
         title=clean(item.findtext('title'));link=item.findtext('link') or item.findtext('guid')
         if not title or not link:continue
@@ -93,7 +96,7 @@ def main():
             entry=registry.get(row['code'])
             if entry:
                 url='https://dart.fss.or.kr/api/companyRSS.xml?crpCd='+entry['corp_code']
-                jobs.append(('news','DART '+row['code'],pool.submit(feed,url,'DART companyRSS','ko','company_release','company',[row['code']])))
+                jobs.append(('news','DART '+row['code'],pool.submit(feed,url,'DART companyRSS','ko','company_release','company',[row['code']],None,entry.get('dart_name',entry['name']))))
         urls=[('DART','https://dart.fss.or.kr/api/todayRSS.xml','ko','company_release','company',aliases),('NVIDIA newsroom','https://nvidianews.nvidia.com/releases.xml','en','company_release','market',None),('Global English press','https://news.google.com/rss/search?q='+quote('(Nasdaq OR "Federal Reserve" OR "AI financing") when:3d')+'&hl=en-US&gl=US&ceid=US:en','en','press','market',None),('Korean market press','https://news.google.com/rss/search?q='+quote('(코스피 OR 미국증시 OR 자금조달) when:3d')+'&hl=ko&gl=KR&ceid=KR:ko','ko','press','market',None)]
         for source,url,language,kind,scope,mapping in urls:jobs.append(('news',source,pool.submit(feed,url,source,language,kind,scope,None,mapping)))
         for kind,label,future in jobs:

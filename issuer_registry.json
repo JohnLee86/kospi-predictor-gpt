@@ -1,1 +1,72 @@
-{"137310":{"corp_code":"00854997","name":"에스디바이오센서","verified_source":"https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00854997","verification":"Official RSS channel title matches issuer; registry is intentionally partial"}}
+{
+  "137310": {
+    "corp_code": "00854997",
+    "name": "에스디바이오센서",
+    "verified_source": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00854997",
+    "verification": "Official RSS channel title matches issuer; registry is intentionally partial"
+  },
+  "005930": {
+    "name": "삼성전자",
+    "dart_name": "삼성전자",
+    "corp_code": "00126380",
+    "verified_source": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00126380",
+    "verification": "DART : (유가)삼성전자의 공시",
+    "observed_at": "2026-12-17T16:57:00.551434+00:00"
+  },
+  "000660": {
+    "name": "SK하이닉스",
+    "dart_name": "SK하이닉스",
+    "corp_code": "00164779",
+    "verified_source": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00164779",
+    "verification": "DART : (유가)SK하이닉스의 공시",
+    "observed_at": "2026-12-17T16:57:00.121101+00:00"
+  },
+  "005380": {
+    "name": "현대차",
+    "dart_name": "현대자동차",
+    "corp_code": "00164742",
+    "verified_source": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00164742",
+    "verification": "DART : (유가)현대자동차의 공시",
+    "observed_at": "2026-12-17T16:57:03.791107+00:00"
+  },
+  "035720": {
+    "name": "카카오",
+    "dart_name": "카카오",
+    "corp_code": "00258801",
+    "verified_source": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00258801",
+    "verification": "DART : (유가)카카오의 공시",
+    "observed_at": "2026-12-17T16:57:04.088046+00:00"
+  },
+  "000270": {
+    "name": "기아",
+    "dart_name": "기아",
+    "corp_code": "00106641",
+    "verified_source": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00106641",
+    "verification": "DART : (유가)기아의 공시",
+    "observed_at": "2026-12-17T16:57:03.749393+00:00"
+  },
+  "006400": {
+    "name": "삼성SDI",
+    "dart_name": "삼성SDI",
+    "corp_code": "00126362",
+    "verified_source": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00126362",
+    "verification": "DART : (유가)삼성SDI의 공시",
+    "observed_at": "2026-12-17T16:57:07.260697+00:00"
+  },
+  "009150": {
+    "name": "삼성전기",
+    "dart_name": "삼성전기",
+    "corp_code": "00126371",
+    "verified_source": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00126371",
+    "verification": "DART : (유가)삼성전기의 공시",
+    "observed_at": "2026-12-17T16:57:07.183495+00:00"
+  },
+  "003490": {
+    "name": "대한항공",
+    "dart_name": "대한항공",
+    "corp_code": "00113526",
+    "verified_source": "https://dart.fss.or.kr/api/companyRSS.xml?crpCd=00113526",
+    "verification": "DART : (유가)대한항공의 공시",
+    "observed_at": "2026-12-17T16:57:10.154117+00:00"
+  }
+}
