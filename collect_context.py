@@ -40,19 +40,32 @@ def parse_date(value):
 def clean(value):return html.unescape(re.sub('<[^>]+>',' ',value or '')).strip()
 
 
-def feed(url,source,language,kind,scope,codes=None,aliases=None,issuer=None):
+def feed(url,source,language,kind,scope,codes=None,aliases=None,issuer=None,quarantine=None):
     raw=get(url);root=ET.fromstring(raw);seen=stamp();events=[]
     if issuer:
         from dart_guard import verify_channel
-        verify_channel(root,issuer)
+        if quarantine is None:
+            verify_channel(root,issuer)
+        elif root.findtext('./channel/title')!=f'DART : (유가){issuer}의 공시':
+            raise ValueError('DART issuer channel mismatch')
     for item in root.findall('.//item'):
         title=clean(item.findtext('title'));link=item.findtext('link') or item.findtext('guid')
+        published=parse_date(item.findtext('pubDate') or item.findtext('{http://purl.org/dc/elements/1.1/}date'))
+        if issuer and quarantine is not None and (not title.startswith(f'(유가){issuer} - ') or not published or not link):
+            quarantine.append(dict(title=title,url=link,published_at=published,first_seen_at=seen,feed_url=url,expected=issuer,codes=[],reason='issuer mismatch or missing timestamp/link'))
+            continue
+        if source=='DART' and not published:
+            if quarantine is not None:
+                quarantine.append(dict(title=title,url=link,published_at=None,first_seen_at=seen,feed_url=url,codes=[],reason='missing or ambiguous publication time'))
+            continue
         if not title or not link:continue
         selected=list(codes or [])
         if aliases:
-            selected=[c for c,names in aliases.items() if any(name in title for name in names)]
+            if source=='DART':
+                selected=[c for c,names in aliases.items() if any(title.startswith(f'(유가){name} - ') for name in names)]
+            else:
+                selected=[c for c,names in aliases.items() if any(name in title for name in names)]
             if not selected:continue
-        published=parse_date(item.findtext('pubDate') or item.findtext('{http://purl.org/dc/elements/1.1/}date'))
         publisher=item.find('source')
         events.append({'title':title,'summary':'','url':link,'source':publisher.text if publisher is not None and publisher.text else source,'feed_url':url,'language':language,'kind':kind,'scope':scope,'codes':selected,'published_at':published,'first_seen_at':seen,'text_coverage':'headline_only'})
     return events
@@ -84,7 +97,7 @@ def main():
     out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
     records=list(csv.DictReader(open(a.universe)))
     aliases={r['code']:[r['name']] for r in records}
-    jobs=[];errors=[];events=[];financial=[]
+    jobs=[];errors=[];events=[];financial=[];quarantine=[]
     with ThreadPoolExecutor(max_workers=8) as pool:
         for row in records:
             query=quote('"'+row['name']+'" when:3d')
@@ -96,9 +109,9 @@ def main():
             entry=registry.get(row['code'])
             if entry:
                 url='https://dart.fss.or.kr/api/companyRSS.xml?crpCd='+entry['corp_code']
-                jobs.append(('news','DART '+row['code'],pool.submit(feed,url,'DART companyRSS','ko','company_release','company',[row['code']],None,entry.get('dart_name',entry['name']))))
+                jobs.append(('news','DART '+row['code'],pool.submit(feed,url,'DART companyRSS','ko','company_release','company',[row['code']],None,entry.get('dart_name',entry['name']),quarantine)))
         urls=[('DART','https://dart.fss.or.kr/api/todayRSS.xml','ko','company_release','company',aliases),('NVIDIA newsroom','https://nvidianews.nvidia.com/releases.xml','en','company_release','market',None),('Global English press','https://news.google.com/rss/search?q='+quote('(Nasdaq OR "Federal Reserve" OR "AI financing") when:3d')+'&hl=en-US&gl=US&ceid=US:en','en','press','market',None),('Korean market press','https://news.google.com/rss/search?q='+quote('(코스피 OR 미국증시 OR 자금조달) when:3d')+'&hl=ko&gl=KR&ceid=KR:ko','ko','press','market',None)]
-        for source,url,language,kind,scope,mapping in urls:jobs.append(('news',source,pool.submit(feed,url,source,language,kind,scope,None,mapping)))
+        for source,url,language,kind,scope,mapping in urls:jobs.append(('news',source,pool.submit(feed,url,source,language,kind,scope,None,mapping,None,quarantine)))
         for kind,label,future in jobs:
             try:
                 result=future.result()
@@ -111,7 +124,8 @@ def main():
     run=out/datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ');run.mkdir(exist_ok=False)
     (run/'events.json').write_text(json.dumps(accumulated,ensure_ascii=False,indent=2))
     (run/'financial_snapshots.json').write_text(json.dumps(financial,ensure_ascii=False,indent=2))
-    counts={'observed_at':stamp(),'companies':len(records),'events_seen':len(events),'unique_events_total':len(accumulated),'english_events':sum(e['language']=='en' for e in accumulated),'issuer_events':sum(e['kind']=='company_release' for e in accumulated),'issuer_registry_coverage':sum(r['code'] in registry for r in records),'financial_snapshots':len(financial),'financial_with_values':sum(bool(x['metrics']) for x in financial),'errors':errors,'historical_news_training_available':False,'warning':'These events were first observed now. They cannot be used to replay an earlier prediction as if known then.'}
+    (run/'dart_quarantine.json').write_text(json.dumps(quarantine,ensure_ascii=False,indent=2))
+    counts={'dart_quarantined':len(quarantine),'observed_at':stamp(),'companies':len(records),'events_seen':len(events),'unique_events_total':len(accumulated),'english_events':sum(e['language']=='en' for e in accumulated),'issuer_events':sum(e['kind']=='company_release' for e in accumulated),'issuer_registry_coverage':sum(r['code'] in registry for r in records),'financial_snapshots':len(financial),'financial_with_values':sum(bool(x['metrics']) for x in financial),'errors':errors,'historical_news_training_available':False,'warning':'These events were first observed now. They cannot be used to replay an earlier prediction as if known then.'}
     (run/'manifest.json').write_text(json.dumps(counts,ensure_ascii=False,indent=2))
     (out/'latest_run.txt').write_text(str(run))
     print(json.dumps(counts,ensure_ascii=False,indent=2),flush=True)
