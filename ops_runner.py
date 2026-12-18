@@ -115,17 +115,22 @@ def night(date):
         result={'status':'collecting_point_in_time_history','changes':'news/financial collectors, risk gating and data audit enabled; no unsupported accuracy claim','auto_promoted':False}
     else:
         data=pd.concat([pd.read_json(p,dtype={'code':str}) for p in files],ignore_index=True)
-        days=sorted(pd.to_datetime(data.prediction_cutoff,utc=True).dt.date.unique())
-        result={'status':'insufficient_forward_history','days':len(days),'required_for_train_and_final':120,'auto_promoted':False}
-        if len(days)>=120:
-            boundary=days[-60];dates=pd.to_datetime(data.prediction_cutoff,utc=True).dt.date
-            train=data[dates<boundary];test=data[dates>=boundary]
-            if pd.to_datetime(train.label_available_at,utc=True).max()>=pd.to_datetime(test.prediction_cutoff,utc=True).min():raise ValueError('Training outcomes overlap final prediction period')
+        from forward_window import windows
+        result,folds=windows(data,datetime.now(KST))
+        result['status']='insufficient_certified_forward_history'
+        if folds is not None:
+            train,test=folds
             numeric=[c for c in ['r1','r5','r20','liquidity','previous_probability','new_probability','news_count','news_negative_flags','news_positive_flags','company_release_count','foreign_news_count','financial_available','financial_age_days','fin_per','fin_pbr','fin_eps','fin_bps','fin_dividendYieldRatio','fin_marketValue'] if c in train]
             model=fit_hybrid(train,numeric)
             p=model.predict_proba(test)[:,1]
-            # Accuracy alone cannot qualify deployment; explicit ablation/net-return evidence required.
-            result={'status':'hybrid_candidate_fitted_shadow_only','train_rows':len(train),'test_rows':len(test),'classification_accuracy':float(((p>=.5)==test.target).mean()),'auto_promoted':False,'reason':'separate news ablation, paired day-block interval, verified regular-session prices and positive net-return evidence still required'}
+            from sklearn.pipeline import make_pipeline
+            from sklearn.impute import SimpleImputer
+            from sklearn.preprocessing import StandardScaler
+            from sklearn.linear_model import LogisticRegression
+            clean=[c for c in numeric if 'news' not in c and c!='company_release_count']
+            baseline=make_pipeline(SimpleImputer(strategy='median',add_indicator=True),StandardScaler(),LogisticRegression(C=.1,max_iter=500,solver='liblinear',random_state=42))
+            q=baseline.fit(train[clean],train.target).predict_proba(test[clean])[:,1]
+            result.update(status='validation_only_final_unscored',validation_accuracy=float(((p>=.5)==test.target).mean()),without_news_accuracy=float(((q>=.5)==test.target).mean()))
             import joblib
             joblib.dump(model,out/'candidate.joblib')
     (out/'experiment.json').write_text(json.dumps(result,ensure_ascii=False,indent=2));print(json.dumps(result,ensure_ascii=False,indent=2))

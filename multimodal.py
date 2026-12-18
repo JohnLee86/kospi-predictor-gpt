@@ -93,7 +93,7 @@ def fit_hybrid(train,numeric_columns,min_news_days=60,min_news_rows=200):
     forbidden={'target','label_available_at','prediction_cutoff','next_return','today_close','today_high','open_close_net'}
     if forbidden.intersection(numeric_columns):raise ValueError('Outcome/availability columns cannot be model predictors')
     active=train[train.news_count>0]
-    days=pd.to_datetime(active.prediction_cutoff,utc=True).dt.date.nunique()
+    days=pd.to_datetime(active.prediction_cutoff,utc=True).dt.tz_convert('Asia/Seoul').dt.date.nunique()
     if len(active)<min_news_rows or days<min_news_days:
         raise ValueError(f'Insufficient point-in-time text history: {len(active)} rows/{days} days; need {min_news_rows}/{min_news_days}. Do not label a price-only fit as multimodal.')
     if not (pd.to_datetime(train.label_available_at,utc=True)>pd.to_datetime(train.prediction_cutoff,utc=True)).all():

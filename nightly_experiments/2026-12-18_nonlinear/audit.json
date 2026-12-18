@@ -1,0 +1,44 @@
+{
+  "manifest": {
+    "observed_at": "2026-12-18T13:04:39.175778+00:00",
+    "companies": 300,
+    "events_seen": 13099,
+    "unique_events_total": 45664,
+    "english_events": 1515,
+    "issuer_events": 81,
+    "issuer_registry_coverage": 8,
+    "financial_snapshots": 300,
+    "financial_with_values": 300,
+    "historical_news_training_available": false,
+    "warning": "These events were first observed now. They cannot be used to replay an earlier prediction as if known then."
+  },
+  "error_counts": [
+    [
+      [
+        "news",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      19
+    ],
+    [
+      [
+        "news",
+        "DART item issuer mismatch"
+      ],
+      1
+    ]
+  ],
+  "feed_errors": [
+    "DART 035720"
+  ],
+  "changed": 444,
+  "missing_finance": 0,
+  "new_ids": 6052,
+  "links": 11333,
+  "spam": 0,
+  "translation": 0,
+  "flags": {
+    "possible_correction": 141
+  },
+  "promoted": false
+}
