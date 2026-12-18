@@ -118,14 +118,19 @@ def main():
                 if kind=='news':events.extend(result)
                 else:financial.append(result)
             except Exception as exc:errors.append({'kind':kind,'label':label,'error':str(exc)})
-    accumulated=store_events(out/'events.sqlite',events)
     day=datetime.now(timezone.utc).strftime('%Y-%m-%d')
     # Immutable daily collection runs, including sparse/failed-source coverage.
     run=out/datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ');run.mkdir(exist_ok=False)
+    from observation_audit import conflicts
+    # Preserve every original source observation before the canonical upsert.
+    (run/'observations.json').write_text(json.dumps(events,ensure_ascii=False))
+    flags=conflicts(events)
+    (run/'observation_conflicts.json').write_text(json.dumps(flags))
+    accumulated=store_events(out/'events.sqlite',events)
     (run/'events.json').write_text(json.dumps(accumulated,ensure_ascii=False,indent=2))
     (run/'financial_snapshots.json').write_text(json.dumps(financial,ensure_ascii=False,indent=2))
     (run/'dart_quarantine.json').write_text(json.dumps(quarantine,ensure_ascii=False,indent=2))
-    counts={'dart_quarantined':len(quarantine),'observed_at':stamp(),'companies':len(records),'events_seen':len(events),'unique_events_total':len(accumulated),'english_events':sum(e['language']=='en' for e in accumulated),'issuer_events':sum(e['kind']=='company_release' for e in accumulated),'issuer_registry_coverage':sum(r['code'] in registry for r in records),'financial_snapshots':len(financial),'financial_with_values':sum(bool(x['metrics']) for x in financial),'errors':errors,'historical_news_training_available':False,'warning':'These events were first observed now. They cannot be used to replay an earlier prediction as if known then.'}
+    counts={'observation_conflicts':len(flags),'dart_quarantined':len(quarantine),'observed_at':stamp(),'companies':len(records),'events_seen':len(events),'unique_events_total':len(accumulated),'english_events':sum(e['language']=='en' for e in accumulated),'issuer_events':sum(e['kind']=='company_release' for e in accumulated),'issuer_registry_coverage':sum(r['code'] in registry for r in records),'financial_snapshots':len(financial),'financial_with_values':sum(bool(x['metrics']) for x in financial),'errors':errors,'historical_news_training_available':False,'warning':'These events were first observed now. They cannot be used to replay an earlier prediction as if known then.'}
     (run/'manifest.json').write_text(json.dumps(counts,ensure_ascii=False,indent=2))
     (out/'latest_run.txt').write_text(str(run))
     print(json.dumps(counts,ensure_ascii=False,indent=2),flush=True)
