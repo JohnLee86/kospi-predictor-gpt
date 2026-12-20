@@ -1,0 +1,13 @@
+{
+  "summary": "12월 17~18일은 고정 명단이 없어 평가하지 않았습니다. 주말 실험에서 변동성을 반영하면 재사용 구간 하위 5% 거래일의 평균 손실이 3.27%에서 3.16%로 줄었으나 전체 비용 후 일평균은 −0.258%였습니다. 종가 상승 비율과 수익이 함께 개선되지 않아 기존 모델을 유지했습니다. 검증된 전향 자료가 없어 뉴스 결합 효과는 미확인입니다.",
+  "included": {
+    "2026-12-20_winsor/morning_2026-12-21.txt": "b682560992f0c7a9825992cf7e6dd198fe16fdc7f50f80133dbbb66365fbca84",
+    "2026-12-18_nonlinear/morning_2026-12-21.txt": "7b80a87772ece391f669a2ae4f967d6d96094eb33465828fc689662a173d3314",
+    "2026-12-20_gap/morning_2026-12-21.txt": "375e0b752041a9abb2092def6b3e6fb5c8f90ff235feb281284ca51f81c06c39",
+    "2026-12-19_turnover/morning_2026-12-21.txt": "a41bd889116a8cf28bbf387c57ffb96caaf2d72039b86abeaa3d999e5be2a9e9",
+    "2026-12-21_volscale/morning_2026-12-21.txt": "008f39f632dc98215c51e5aecb424858a102365415243feb8f3977b1147daa58",
+    "2026-12-19_poolgate/morning_2026-12-21.txt": "c87743ea652d68e35a05fd39f5c1af58f21e946498b198d486e628846398bd4b",
+    "2026-12-19_annual/morning_2026-12-21.txt": "38601e1fe9afb4ffdc380329770b22bcce1680107c06f904a0ddc068da73b655",
+    "2026-12-20_liquidity/morning_2026-12-21.txt": "ee4702ddf8e2a02bf589983ea9737042240725723d9eae91746b42b213131eb3"
+  }
+}
