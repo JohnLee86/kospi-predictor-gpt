@@ -1,0 +1,14 @@
+{
+  "20261220T200239Z": {
+    "changed_terms": 5,
+    "changed_alerts": [],
+    "prior_case": false
+  },
+  "20261220T171120Z": {
+    "changed_terms": 5,
+    "changed_alerts": [
+      "180640"
+    ],
+    "prior_case": true
+  }
+}
