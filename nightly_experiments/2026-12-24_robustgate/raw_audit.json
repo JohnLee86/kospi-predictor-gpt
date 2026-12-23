@@ -1,0 +1,15 @@
+{
+  "observations": 13161,
+  "conflicts": 1262,
+  "conflict_fields": {
+    "codes": 1262,
+    "title": 4,
+    "scope": 5
+  },
+  "unknown_publication": 0,
+  "source_types": {
+    "ko_press": 13112,
+    "ko_company_release": 29,
+    "en_company_release": 20
+  }
+}
