@@ -1,0 +1,11 @@
+{
+  "raw_days": 2,
+  "raw_rows": 200,
+  "eligible_days": 0,
+  "eligible_rows": 0,
+  "min_training_days": 60,
+  "validation_days": 20,
+  "held_out_days": 60,
+  "auto_promoted": false,
+  "status": "insufficient_certified_forward_history"
+}
