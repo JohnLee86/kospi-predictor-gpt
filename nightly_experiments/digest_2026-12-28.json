@@ -1,0 +1,14 @@
+{
+  "summary": "시장·후보군·상위 100종목의 위험과 상승 여력, 날짜별 재학습을 비교했습니다. 보수적 수익 기준은 검증에서 5일만 참여했고 재사용 구간에서는 일평균 순수익이 +0.0219%에서 +0.0199%로 낮아졌습니다. 독립 검증 및 뉴스 이력이 부족해 기존 모델을 유지했습니다.",
+  "included": {
+    "2026-12-27_blockvote/morning_2026-12-28.txt": "feb374203c88e45a88dae8ce07087a7e8afb127cd36dbb743af73e766a5e9450",
+    "2026-12-27_lowerquartile/morning_2026-12-28.txt": "65293d09a9f81390c6ef1b01080e41c4dbebeaba8587e9d858fd13ce6f39960e",
+    "2026-12-25_severity/morning_2026-12-28.txt": "43217e154cf558847beb1dbf7a9e12901f294bfd72a1ca4416650c12dfb8d828",
+    "2026-12-25_drift/morning_2026-12-28.txt": "4c4764331eed866329e2b8f5698120e9083d5151bcf9353e946a7e7c50be5c15",
+    "2026-12-25_lossprob/morning_2026-12-28.txt": "a3eb7da292ec8ba73e116bced3914968ef071b4ec55ea23ca1091496a3d38b70",
+    "2026-12-24_attribution/morning_2026-12-28.txt": "2e400841aff6ce8f33b2b87de7517f482beb2a3da6e83327fd30c7ff7d820081",
+    "2026-12-26_poolrisk/morning_2026-12-28.txt": "cc31c1f4c52db9d18812441cb79f3203ddccede94f357310c9c26f0c616546b5",
+    "2026-12-26_tailbalance/morning_2026-12-28.txt": "a5b41e2792571163aab95482109b92dded2a24df3a470b309fd9c1d0b8e07b73",
+    "2026-12-26_pickrisk/morning_2026-12-28.txt": "45d1f5c15c3b995fefb2cbd0d418ec35b84a41e3548c020ef2f519d1d548cad1"
+  }
+}
