@@ -1,0 +1,14 @@
+{
+  "company": {
+    "conflicts": 1008,
+    "changed": 139,
+    "fewer": 77,
+    "risk_changed": 0
+  },
+  "market": {
+    "conflicts": 17,
+    "changed": 0,
+    "fewer": 0,
+    "risk_changed": 0
+  }
+}
