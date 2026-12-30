@@ -1,0 +1,38 @@
+[
+  {
+    "year": 2019,
+    "train_rows": 158088,
+    "last_label": "2018-12-28 00:00:00",
+    "first_forecast": "2019-01-02 00:00:00"
+  },
+  {
+    "year": 2020,
+    "train_rows": 218913,
+    "last_label": "2019-12-30 00:00:00",
+    "first_forecast": "2020-01-02 00:00:00"
+  },
+  {
+    "year": 2021,
+    "train_rows": 220684,
+    "last_label": "2020-12-30 00:00:00",
+    "first_forecast": "2021-01-04 00:00:00"
+  },
+  {
+    "year": 2022,
+    "train_rows": 221878,
+    "last_label": "2021-12-30 00:00:00",
+    "first_forecast": "2022-01-03 00:00:00"
+  },
+  {
+    "year": 2023,
+    "train_rows": 222231,
+    "last_label": "2022-12-29 00:00:00",
+    "first_forecast": "2023-01-02 00:00:00"
+  },
+  {
+    "year": 2024,
+    "train_rows": 221342,
+    "last_label": "2023-12-28 00:00:00",
+    "first_forecast": "2024-01-02 00:00:00"
+  }
+]
