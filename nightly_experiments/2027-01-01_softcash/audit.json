@@ -1,0 +1,51 @@
+{
+  "manifest": {
+    "observation_conflicts": 957,
+    "dart_quarantined": 4,
+    "observed_at": "2027-01-01T13:08:36.232945+00:00",
+    "companies": 300,
+    "events_seen": 10728,
+    "unique_events_total": 120315,
+    "english_events": 3983,
+    "issuer_events": 172,
+    "issuer_registry_coverage": 8,
+    "financial_snapshots": 288,
+    "financial_with_values": 288,
+    "historical_news_training_available": false,
+    "warning": "These events were first observed now. They cannot be used to replay an earlier prediction as if known then."
+  },
+  "error_counts": [
+    [
+      [
+        "news",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      12
+    ],
+    [
+      [
+        "finance",
+        "<urlopen error timed out>"
+      ],
+      12
+    ],
+    [
+      [
+        "news",
+        "<urlopen error timed out>"
+      ],
+      7
+    ]
+  ],
+  "feed_errors": [],
+  "changed": 414,
+  "missing_finance": 12,
+  "new_ids": 2262,
+  "links": 34214,
+  "spam": 0,
+  "translation": 0,
+  "flags": {
+    "possible_correction": 325
+  },
+  "promoted": false
+}
