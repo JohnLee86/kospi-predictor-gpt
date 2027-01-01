@@ -1,0 +1,39 @@
+{
+  "manifest": {
+    "observation_conflicts": 905,
+    "dart_quarantined": 4,
+    "observed_at": "2027-01-01T17:06:42.761368+00:00",
+    "companies": 300,
+    "events_seen": 10539,
+    "unique_events_total": 120786,
+    "english_events": 4013,
+    "issuer_events": 172,
+    "issuer_registry_coverage": 8,
+    "financial_snapshots": 300,
+    "financial_with_values": 300,
+    "historical_news_training_available": false,
+    "warning": "These events were first observed now. They cannot be used to replay an earlier prediction as if known then."
+  },
+  "error_counts": [
+    [
+      [
+        "news",
+        "HTTP Error 429: Too Many Requests"
+      ],
+      16
+    ]
+  ],
+  "feed_errors": [
+    "Korean market press"
+  ],
+  "changed": 196,
+  "missing_finance": 0,
+  "new_ids": 471,
+  "links": 34375,
+  "spam": 0,
+  "translation": 0,
+  "flags": {
+    "possible_correction": 326
+  },
+  "promoted": false
+}
